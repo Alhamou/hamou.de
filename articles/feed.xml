@@ -5,9 +5,71 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/articles/"/>
   <id>https://hamou.de/articles/</id>
-  <updated>2026-11-08T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>inSky: give someone you love a real star, or a moment of the Moon</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/articles/insky/"/>
+    <id>https://hamou.de/articles/insky/</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>inSky is the gift our team at Alhamou is building: pick a real star in tonight&#x27;s sky, give it a name and a dedication, and send one link that flies the person you love there, with a certificate nobody can change. A second gift keeps the Moon exactly as it looked in one minute of your life.</summary>
+    <content type="html">&lt;h2 id=&quot;what-is-insky&quot;&gt;What is inSky?&lt;/h2&gt;
+&lt;p&gt;inSky is a gift you send as a link. You choose a real star, give it a name and a short dedication, and the person you love receives a link that opens a calm journey from Earth to that star, plus a certificate they can keep and print.&lt;/p&gt;
+&lt;p&gt;Our team at Alhamou has been building inSky since August 2026. It works in the browser on phones and computers, in English, Arabic and German, at &lt;a href=&quot;https://insky.hamou.de/&quot;&gt;insky.hamou.de&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;how-a-star-becomes-a-gift&quot;&gt;How a star becomes a gift&lt;/h2&gt;
+&lt;p&gt;You start from Earth under tonight&#x27;s real sky. You can browse and pick a star yourself, or press one button and let inSky sweep the sky, skip every star that already has a dedication, and fly you to one that is still free.&lt;/p&gt;
+&lt;p&gt;Then you write the name, who it is for, who it is from and a short message. After payment the person receives one short link. Opening it plays a slow, silent journey from Earth to their star, with its name, its constellation and its distance, including the year its light left it.&lt;/p&gt;
+&lt;h2 id=&quot;a-real-sky-not-a-decoration&quot;&gt;A real sky, not a decoration&lt;/h2&gt;
+&lt;p&gt;Every star sits where it really is. inSky draws more than 5,000 stars across the whole sky, north to south, from the ESA Hipparcos catalogue, so there is one above you wherever you live.&lt;/p&gt;
+&lt;p&gt;Around the stars that have them, the planets come from NASA&#x27;s Exoplanet Archive: more than a thousand planets confirmed by observatories. Stars without confirmed planets show an imagined system, and inSky marks it clearly as imagined.&lt;/p&gt;
+&lt;h2 id=&quot;a-certificate-that-cannot-be-changed&quot;&gt;A certificate that cannot be changed&lt;/h2&gt;
+&lt;p&gt;Every dedication becomes a record that is fingerprinted with &lt;span class=&quot;nb&quot;&gt;SHA-256&lt;/span&gt; and digitally signed the moment the payment is complete. After that nobody can change it, not even our team. Anyone can check a certificate on the verify page, and the check runs in their own browser.&lt;/p&gt;
+&lt;p&gt;The certificate shows a portrait of the star and its worlds, the real spectrum of its light, its coordinates and the seal. It comes with ready-made print files (posters, a gift card, an engraving file and a keychain tag) that any print or engraving shop can turn into something to hold. inSky itself ships no physical items.&lt;/p&gt;
+&lt;h2 id=&quot;a-moment-of-the-moon&quot;&gt;A moment of the Moon&lt;/h2&gt;
+&lt;p&gt;The second gift is a minute in time. You choose a date, a time and a place, and inSky computes the Moon exactly as it looked then: its phase, how much of it was lit, and its distance from Earth. That minute in that city is sealed on a certificate, just like a star.&lt;/p&gt;
+&lt;h2 id=&quot;honest-wording&quot;&gt;Honest wording&lt;/h2&gt;
+&lt;p&gt;A star dedication in inSky is a symbolic gift recorded in the inSky registry. It does not buy a star, change an official astronomical name or grant ownership. We say so on every page, because the gift is the meaning and the journey, not a legal claim.&lt;/p&gt;
+&lt;h2 id=&quot;watch-the-films&quot;&gt;Watch the films&lt;/h2&gt;
+&lt;p&gt;The film is available in two languages, as a full video and as a short for phones:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;English: &lt;a href=&quot;https://youtu.be/Gu8DhS8m0sI&quot;&gt;full film&lt;/a&gt; and &lt;a href=&quot;https://youtube.com/shorts/i-jr07aYCWA&quot;&gt;short&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Arabic: &lt;a href=&quot;https://youtu.be/Zi6wap3uUVI&quot;&gt;full film&lt;/a&gt; and &lt;a href=&quot;https://youtube.com/shorts/nNZWCFB0wOY&quot;&gt;short&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;resources&quot;&gt;Resources&lt;/h2&gt;
+&lt;p&gt;inSky publishes guides and reference pages of its own:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/friend&quot;&gt;A star gift for a friend&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/birthday&quot;&gt;A star dedication for a birthday&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/digital-star&quot;&gt;A digital star gift with a personal certificate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/moon-phase&quot;&gt;The Moon on the night you met&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/stars&quot;&gt;Star atlas&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/sources&quot;&gt;Sources and licences&lt;/a&gt; for the star and planet data&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/example&quot;&gt;An example journey&lt;/a&gt; and &lt;a href=&quot;https://insky.hamou.de/example/certificate&quot;&gt;an example certificate&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;who-is-behind-insky&quot;&gt;Who is behind inSky&lt;/h2&gt;
+&lt;p&gt;We are a team of developers at Alhamou, and we build inSky together. We follow the same rule as in everything we make: good technology does not show off its complexity, it makes people&#x27;s lives simpler. Here that means a gift that is quiet, real and easy to send.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;questions&quot;&gt;
+&lt;h2 id=&quot;questions&quot;&gt;Questions&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Is the star officially named after them?&lt;/h3&gt;
+&lt;p&gt;No. The name is a symbolic dedication in the inSky registry. Official astronomical names are not for sale anywhere, and inSky says so clearly.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Can two people get the same star?&lt;/h3&gt;
+&lt;p&gt;No. Once a star has a dedication, inSky skips it and offers only stars that are still free.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Are the planets real?&lt;/h3&gt;
+&lt;p&gt;Planets shown around a star come from NASA&#x27;s Exoplanet Archive when they are confirmed. Stars without confirmed planets show an imagined system, which is labelled as imagined.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Can the certificate be changed later?&lt;/h3&gt;
+&lt;p&gt;No. Each record is fingerprinted and signed the moment the payment completes. Anyone can verify that it has not changed since.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>Shfli: a Syrian online marketplace for cars, real estate, auctions, bazaars and jobs</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/articles/shfli/"/>

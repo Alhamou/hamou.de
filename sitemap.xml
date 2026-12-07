@@ -5,13 +5,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hamou.de/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://hamou.de/articles/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/"/>
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://hamou.de/de/articles/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/"/>
@@ -27,11 +27,74 @@
   </url>
   <url>
     <loc>https://hamou.de/ar/articles/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hamou.de/articles/"/>
+  </url>
+  <url>
+    <loc>https://hamou.de/articles/insky/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hamou.de/articles/insky/"/>
+    <image:image>
+      <image:loc>https://hamou.de/articles/insky/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://hamou.de/articles/insky/poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hamou.de/articles/insky/poster.jpg</video:thumbnail_loc>
+      <video:title>inSky: give someone you love a real star, and give it a name</video:title>
+      <video:description>A short film about inSky by Alhamou: find a real star in tonight&#x27;s sky, give it a name and a dedication, and send a link that flies them there, with a sealed certificate. Star dedications are symbolic, not official astronomical names.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Gu8DhS8m0sI</video:player_loc>
+      <video:publication_date>2026-12-07</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hamou.de/de/articles/insky/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hamou.de/articles/insky/"/>
+    <image:image>
+      <image:loc>https://hamou.de/de/articles/insky/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://hamou.de/de/articles/insky/poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hamou.de/de/articles/insky/poster.jpg</video:thumbnail_loc>
+      <video:title>inSky: Schenk einem lieben Menschen einen echten Stern und gib ihm einen Namen (Video auf Englisch)</video:title>
+      <video:description>Ein kurzer Film über inSky von Alhamou: einen echten Stern am heutigen Himmel finden, ihm einen Namen und eine Widmung geben und einen Link verschicken, der dorthin fliegt, mit versiegeltem Zertifikat. Die Widmungen sind symbolisch und keine offiziellen astronomischen Namen. Das Video ist auf Englisch.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Gu8DhS8m0sI</video:player_loc>
+      <video:publication_date>2026-12-07</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hamou.de/ar/articles/insky/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hamou.de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/insky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hamou.de/articles/insky/"/>
+    <image:image>
+      <image:loc>https://hamou.de/ar/articles/insky/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://hamou.de/ar/articles/insky/poster.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hamou.de/ar/articles/insky/poster.jpg</video:thumbnail_loc>
+      <video:title>inSky: اهدي حدا بتحبه نجمة حقيقية، وعطيها اسم</video:title>
+      <video:description>فيلم قصير عن inSky من شركة الحمو: تجد نجمة حقيقية في سماء الليلة، وتمنحها اسمًا وإهداءً، وترسل رابطًا يسافر بمن تحب إليها مع شهادة مختومة. الإهداء رمزي وليس اسمًا فلكيًا رسميًا.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Zi6wap3uUVI</video:player_loc>
+      <video:publication_date>2026-12-07</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://hamou.de/articles/shfli/</loc>

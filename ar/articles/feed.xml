@@ -5,9 +5,71 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/ar/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/"/>
   <id>https://hamou.de/ar/articles/</id>
-  <updated>2026-11-08T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>inSky: اهدِ من تحب نجمة حقيقية، أو لحظة من القمر</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/insky/"/>
+    <id>https://hamou.de/ar/articles/insky/</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>inSky هي الهدية التي يبنيها فريقنا في شركة الحمو: تختار نجمة حقيقية في سماء الليلة، وتمنحها اسمًا وإهداءً، وترسل رابطًا واحدًا يسافر بمن تحب إليها، مع شهادة لا يستطيع أحد تغييرها. وهدية ثانية تحفظ القمر كما بدا تمامًا في دقيقة من حياتكما.</summary>
+    <content type="html">&lt;h2 id=&quot;ما-هو-insky&quot;&gt;ما هو inSky؟&lt;/h2&gt;
+&lt;p&gt;inSky هدية ترسلها كرابط. تختار نجمة حقيقية، وتمنحها اسمًا وإهداءً قصيرًا، فيصل لمن تحب رابط يفتح رحلة هادئة من الأرض إلى تلك النجمة، مع شهادة يحتفظ بها ويطبعها.&lt;/p&gt;
+&lt;p&gt;يبني فريقنا في شركة الحمو inSky منذ أغسطس 2026. يعمل في المتصفح على الهاتف والكمبيوتر، بالعربية والإنجليزية والألمانية، على &lt;a href=&quot;https://insky.hamou.de/?lang=ar&quot;&gt;insky.hamou.de&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;كيف-تصبح-النجمة-هدية&quot;&gt;كيف تصبح النجمة هدية&lt;/h2&gt;
+&lt;p&gt;تبدأ من الأرض تحت سماء الليلة الحقيقية. يمكنك أن تتجول وتختار نجمة بنفسك، أو تضغط زرًا واحدًا فيبحث inSky في السماء، ويتجاوز كل نجمة لها إهداء، ويسافر بك إلى نجمة ما زالت متاحة.&lt;/p&gt;
+&lt;p&gt;بعدها تكتب الاسم، ولمن الهدية، وممّن، ورسالة قصيرة. بعد الدفع يصل للشخص رابط قصير واحد. عند فتحه تبدأ رحلة بطيئة وصامتة من الأرض إلى نجمته، مع اسمها وكوكبتها وبُعدها، وحتى السنة التي غادرها فيها ضوؤها.&lt;/p&gt;
+&lt;h2 id=&quot;سماء-حقيقية-لا-زينة&quot;&gt;سماء حقيقية، لا زينة&lt;/h2&gt;
+&lt;p&gt;كل نجمة في موقعها الحقيقي. يعرض inSky أكثر من 5,000 نجمة في السماء كلها، من الشمال إلى الجنوب، من فهرس هيباركوس التابع لوكالة الفضاء الأوروبية، لتجد واحدة فوقك أينما كنت.&lt;/p&gt;
+&lt;p&gt;وحول النجوم التي لها كواكب، تأتي الكواكب من أرشيف ناسا للكواكب الخارجية: أكثر من ألف كوكب أكدتها المراصد. أما النجوم التي لم تُؤكَّد كواكبها فتظهر بنظام متخيَّل، ويوضّح inSky بجلاء أنه متخيَّل.&lt;/p&gt;
+&lt;h2 id=&quot;شهادة-لا-يمكن-تغييرها&quot;&gt;شهادة لا يمكن تغييرها&lt;/h2&gt;
+&lt;p&gt;يصبح كل إهداء سجلًا تُنشأ له بصمة &lt;span class=&quot;nb&quot;&gt;SHA-256&lt;/span&gt; ويُوقَّع رقميًا لحظة اكتمال الدفع. بعدها لا يستطيع أحد تغييره، ولا حتى فريقنا. ويمكن لأي شخص التحقق من الشهادة في صفحة التحقق، والتحقق يجري في متصفحه هو.&lt;/p&gt;
+&lt;p&gt;تعرض الشهادة صورة للنجمة وعوالمها، وطيف ضوئها الحقيقي، وإحداثياتها، والختم. ومعها ملفات جاهزة للطباعة (ملصقات، وبطاقة هدية، وملف للنقش، وتعليقة مفاتيح) يحوّلها أي متجر طباعة أو نقش إلى شيء يُلمس. لا يشحن inSky أي منتجات مادية بنفسه.&lt;/p&gt;
+&lt;h2 id=&quot;لحظة-من-القمر&quot;&gt;لحظة من القمر&lt;/h2&gt;
+&lt;p&gt;الهدية الثانية دقيقة من الزمن. تختار تاريخًا ووقتًا ومكانًا، فيحسب inSky القمر كما بدا تمامًا في تلك اللحظة: طوره، وكم كان مضيئًا منه، وبُعده عن الأرض. وتُختم تلك الدقيقة في تلك المدينة على شهادة، تمامًا مثل النجمة.&lt;/p&gt;
+&lt;h2 id=&quot;كلام-صادق&quot;&gt;كلام صادق&lt;/h2&gt;
+&lt;p&gt;إهداء النجمة في inSky هدية رمزية مسجّلة في سجل inSky. لا يشتري نجمة، ولا يغيّر اسمًا فلكيًا رسميًا، ولا يمنح ملكية. نقول ذلك في كل صفحة، لأن الهدية هي المعنى والرحلة، لا حقًا قانونيًا.&lt;/p&gt;
+&lt;h2 id=&quot;شاهد-الفيلم&quot;&gt;شاهد الفيلم&lt;/h2&gt;
+&lt;p&gt;الفيلم متوفر بلغتين، كفيديو كامل وكفيديو قصير للهاتف:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;بالعربية: &lt;a href=&quot;https://youtu.be/Zi6wap3uUVI&quot;&gt;الفيلم كاملًا&lt;/a&gt; و&lt;a href=&quot;https://youtube.com/shorts/nNZWCFB0wOY&quot;&gt;النسخة القصيرة&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;بالإنجليزية: &lt;a href=&quot;https://youtu.be/Gu8DhS8m0sI&quot;&gt;الفيلم كاملًا&lt;/a&gt; و&lt;a href=&quot;https://youtube.com/shorts/i-jr07aYCWA&quot;&gt;النسخة القصيرة&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;مصادر&quot;&gt;مصادر&lt;/h2&gt;
+&lt;p&gt;ينشر inSky أدلّة وصفحات مرجعية خاصة به:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/friend?lang=ar&quot;&gt;هدية نجمة لصديق&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/birthday?lang=ar&quot;&gt;إهداء نجمة في عيد ميلاد&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/digital-star?lang=ar&quot;&gt;هدية نجمة رقمية مع شهادة شخصية&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/gifts/moon-phase?lang=ar&quot;&gt;القمر في ليلة لقائكما&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/stars&quot;&gt;أطلس النجوم&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/sources&quot;&gt;المصادر والتراخيص&lt;/a&gt; لبيانات النجوم والكواكب&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://insky.hamou.de/example&quot;&gt;رحلة نموذجية&lt;/a&gt; و&lt;a href=&quot;https://insky.hamou.de/example/certificate&quot;&gt;شهادة نموذجية&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;من-يقف-وراء-insky&quot;&gt;من يقف وراء inSky&lt;/h2&gt;
+&lt;p&gt;نحن فريق من المبرمجين في شركة الحمو، نبني inSky معًا. ونعمل بالقاعدة نفسها في كل ما نبنيه: التكنولوجيا الجيدة لا تستعرض تعقيدها، بل تجعل حياة الناس أبسط. وهنا يعني ذلك هدية هادئة وحقيقية وسهلة الإرسال.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;أسئلة-شائعة&quot;&gt;
+&lt;h2 id=&quot;أسئلة-شائعة&quot;&gt;أسئلة شائعة&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل تُسمّى النجمة باسمهم رسميًا؟&lt;/h3&gt;
+&lt;p&gt;لا. الاسم إهداء رمزي في سجل inSky. الأسماء الفلكية الرسمية لا تُباع في أي مكان، وinSky يقول ذلك بوضوح.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل يمكن لشخصين الحصول على النجمة نفسها؟&lt;/h3&gt;
+&lt;p&gt;لا. حين يصبح للنجمة إهداء، يتجاوزها inSky ولا يعرض إلا النجوم المتاحة.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل الكواكب حقيقية؟&lt;/h3&gt;
+&lt;p&gt;الكواكب المعروضة حول النجمة تأتي من أرشيف ناسا للكواكب الخارجية حين تكون مؤكدة. والنجوم التي لم تُؤكَّد كواكبها تظهر بنظام متخيَّل، مع توضيح أنه متخيَّل.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل يمكن تغيير الشهادة لاحقًا؟&lt;/h3&gt;
+&lt;p&gt;لا. يحصل كل سجل على بصمة وتوقيع لحظة اكتمال الدفع، ويمكن لأي شخص التحقق من أنه لم يتغير منذ ذلك الحين.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>شفلي: سوق إلكتروني سوري للسيارات والعقارات والمزادات والبازارات وفرص العمل</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/shfli/"/>

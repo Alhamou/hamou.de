@@ -1,0 +1,51 @@
+{
+  "slug": "insky",
+  "date_published": "2026-12-07",
+  "date_modified": "2026-12-07",
+  "theme": { "bg": "#07080c", "accent": "#ffd6a0", "fg": "#f2f1ee" },
+  "mark": "INSKY",
+  "icon": "oss/insky.png",
+  "product": {
+    "name": "inSky",
+    "category": "LifestyleApplication",
+    "operating_system": "Web",
+    "since": "2026-08",
+    "url": {
+      "en": "https://insky.hamou.de/",
+      "de": "https://insky.hamou.de/?lang=de",
+      "ar": "https://insky.hamou.de/?lang=ar"
+    },
+    "languages": ["en", "de", "ar"]
+  },
+  "video": {
+    "youtube_id": "Gu8DhS8m0sI",
+    "title": "inSky: give someone you love a real star, and give it a name",
+    "description": "A short film about inSky by Alhamou: find a real star in tonight's sky, give it a name and a dedication, and send a link that flies them there, with a sealed certificate. Star dedications are symbolic, not official astronomical names.",
+    "upload_date": "2026-12-07",
+    "duration": "",
+    "language": "en",
+    "poster_kicker": "Short film",
+    "poster_title": "inSky",
+    "poster_subtitle": "Give someone you love a real star, and give it a name",
+    "by_lang": {
+      "de": {
+        "title": "inSky: Schenk einem lieben Menschen einen echten Stern und gib ihm einen Namen (Video auf Englisch)",
+        "description": "Ein kurzer Film über inSky von Alhamou: einen echten Stern am heutigen Himmel finden, ihm einen Namen und eine Widmung geben und einen Link verschicken, der dorthin fliegt, mit versiegeltem Zertifikat. Die Widmungen sind symbolisch und keine offiziellen astronomischen Namen. Das Video ist auf Englisch.",
+        "poster_kicker": "Kurzfilm · auf Englisch",
+        "poster_title": "inSky",
+        "poster_subtitle": "Ein echter Stern als Geschenk, mit einem Namen"
+      },
+      "ar": {
+        "youtube_id": "Zi6wap3uUVI",
+        "title": "inSky: اهدي حدا بتحبه نجمة حقيقية، وعطيها اسم",
+        "description": "فيلم قصير عن inSky من شركة الحمو: تجد نجمة حقيقية في سماء الليلة، وتمنحها اسمًا وإهداءً، وترسل رابطًا يسافر بمن تحب إليها مع شهادة مختومة. الإهداء رمزي وليس اسمًا فلكيًا رسميًا.",
+        "upload_date": "2026-12-07",
+        "duration": "",
+        "language": "ar",
+        "poster_kicker": "فيلم قصير",
+        "poster_title": "inSky",
+        "poster_subtitle": "اهدِ من تحب نجمة حقيقية، وامنحها اسمًا"
+      }
+    }
+  }
+}

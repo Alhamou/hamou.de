@@ -68,7 +68,8 @@ footer a:focus-visible,
 .arabSolutions a:focus-visible,
 .statement a:focus-visible,
 .career a:focus-visible,
-.ossInvite a:focus-visible {
+.ossInvite a:focus-visible,
+.insky a:focus-visible {
   outline-color: var(--acid);
 }
 
@@ -746,7 +747,8 @@ footer a:focus-visible,
 }
 
 /* Nadhif Section */
-.nadhif {
+.nadhif,
+.insky {
   color: #eef4fb;
   background: #10233f;
   padding: 120px 0;
@@ -754,7 +756,8 @@ footer a:focus-visible,
   overflow: hidden;
 }
 
-.nadhif:after {
+.nadhif:after,
+.insky:after {
   content: "NADHIF";
   color: #ffffff08;
   letter-spacing: -18px;
@@ -765,7 +768,8 @@ footer a:focus-visible,
   left: -15px;
 }
 
-.nadhifGrid {
+.nadhifGrid,
+.inskyGrid {
   z-index: 1;
   grid-template-columns: 0.9fr 1.1fr;
   gap: 130px;
@@ -773,29 +777,34 @@ footer a:focus-visible,
   position: relative;
 }
 
-.nadhifStatus {
+.nadhifStatus,
+.inskyStatus {
   color: #c9e9f7;
   border-color: #6fd3f533;
 }
 
-.nadhifStatus i {
+.nadhifStatus i,
+.inskyStatus i {
   background: #6fd3f5;
   box-shadow: 0 0 0 5px #6fd3f51c;
 }
 
-.nadhifLabel {
+.nadhifLabel,
+.inskyLabel {
   color: #9fb8d4;
   border-color: #ffffff26;
 }
 
-.nadhifLogo {
+.nadhifLogo,
+.inskyLogo {
   width: 86px;
   height: 86px;
   margin-top: 45px;
   margin-bottom: 25px;
 }
 
-.nadhifLogo img {
+.nadhifLogo img,
+.inskyLogo img {
   filter: drop-shadow(0 18px 22px #00000080);
   display: block;
   width: 100%;
@@ -803,56 +812,66 @@ footer a:focus-visible,
   object-fit: cover;
 }
 
-.nadhifIntro h2 {
+.nadhifIntro h2,
+.inskyIntro h2 {
   margin: 0;
   font-size: clamp(52px, 6vw, 78px);
   line-height: 1.1;
 }
 
-.nadhifTagline {
+.nadhifTagline,
+.inskyTagline {
   color: #d6e3f2;
   margin-top: 27px;
   font-size: 24px;
   line-height: 1.65;
 }
 
-.nadhifCopy {
+.nadhifCopy,
+.inskyCopy {
   padding-top: 72px;
 }
 
-.nadhifCopy h3 {
+.nadhifCopy h3,
+.inskyCopy h3 {
   margin: 0 0 27px;
   font-size: 32px;
   line-height: 1.55;
 }
 
-.nadhifCopy > p {
+.nadhifCopy > p,
+.inskyCopy > p {
   color: #b9cadd;
   font-size: 16px;
   line-height: 1.95;
 }
 
-.nadhifFeatures {
+.nadhifFeatures,
+.inskyFeatures {
   margin: 38px 0;
 }
 
-.nadhifFeatures div {
+.nadhifFeatures div,
+.inskyFeatures div {
   border-top: 1px solid #ffffff24;
   gap: 20px;
   padding: 17px 0;
   display: flex;
 }
 
-.nadhifFeatures span {
+.nadhifFeatures span,
+.inskyFeatures span {
   color: #6fd3f5;
   font: 11px 'Manrope', sans-serif;
 }
 
-.nadhifFeatures b {
+.nadhifFeatures b,
+.inskyFeatures b {
   font-size: 15px;
 }
 
-.nadhifCta {
+.nadhifCta,
+.inskyCta {
   color: #10233f;
   background: #e6eef7;
   padding: 15px 19px;
@@ -861,11 +880,13 @@ footer a:focus-visible,
   display: inline-block;
 }
 
-.nadhifCta:hover {
+.nadhifCta:hover,
+.inskyCta:hover {
   background: #ffffff;
 }
 
-.nadhifCta b {
+.nadhifCta b,
+.inskyCta b {
   color: #1f7fb3;
   padding-inline-start: 22px;
 }
@@ -1268,7 +1289,8 @@ html[dir="ltr"] .statement blockquote span {
 
 html[dir="ltr"] .shfli:after,
 html[dir="ltr"] .arabSolutions:after,
-html[dir="ltr"] .nadhif:after {
+html[dir="ltr"] .nadhif:after,
+html[dir="ltr"] .insky:after {
   left: auto;
   right: -15px;
 }
@@ -1386,12 +1408,14 @@ html[dir="ltr"] .nadhif:after {
 }
 
 .nadhifVideo,
-.takeVideo {
+.takeVideo,
+.inskyVideo {
   max-width: 460px;
   margin-top: 44px;
 }
 
-.nadhifVideo {
+.nadhifVideo,
+.inskyVideo {
   --art-bg: #0b1a30;
 }
 
@@ -1400,7 +1424,8 @@ html[dir="ltr"] .nadhif:after {
 }
 
 .nadhifVideoCap,
-.takeVideoCap {
+.takeVideoCap,
+.inskyVideoCap {
   color: #9fb8d4;
   max-width: 460px;
   margin: 14px 0 0;
@@ -1415,7 +1440,8 @@ html[dir="ltr"] .nadhif:after {
 .nadhifLinks,
 .takeLinks,
 .arabLinks,
-.shfliLinks {
+.shfliLinks,
+.inskyLinks {
   flex-wrap: wrap;
   align-items: center;
   gap: 16px 28px;
@@ -1425,7 +1451,8 @@ html[dir="ltr"] .nadhif:after {
 .nadhifArticle,
 .takeArticle,
 .arabArticle,
-.shfliArticle {
+.shfliArticle,
+.inskyArticle {
   color: #e6eef7;
   border-bottom: 1px solid #e6eef7;
   align-items: center;
@@ -1545,7 +1572,8 @@ html[lang="de"] .ml > [data-l="de"] {
 .nadhifArticle b,
 .takeArticle b,
 .arabArticle b,
-.shfliArticle b {
+.shfliArticle b,
+.inskyArticle b {
   transition: transform 0.18s ease;
   display: inline-flex;
 }
@@ -1554,7 +1582,8 @@ html[lang="de"] .ml > [data-l="de"] {
 .nadhifArticle:hover b,
 .takeArticle:hover b,
 .arabArticle:hover b,
-.shfliArticle:hover b {
+.shfliArticle:hover b,
+.inskyArticle:hover b {
   transform: translateX(-5px);
 }
 
@@ -1562,7 +1591,8 @@ html[dir="ltr"] .homeArtAll:hover b,
 html[dir="ltr"] .nadhifArticle:hover b,
 html[dir="ltr"] .takeArticle:hover b,
 html[dir="ltr"] .arabArticle:hover b,
-html[dir="ltr"] .shfliArticle:hover b {
+html[dir="ltr"] .shfliArticle:hover b,
+html[dir="ltr"] .inskyArticle:hover b {
   transform: translateX(5px);
 }
 
@@ -1635,7 +1665,10 @@ html[dir="ltr"] .homeArt:only-child h3 {
 .shfliCopy h3,
 .nadhifIntro h2,
 .nadhifTagline,
-.nadhifCopy h3 {
+.nadhifCopy h3,
+.inskyIntro h2,
+.inskyTagline,
+.inskyCopy h3 {
   letter-spacing: 0;
   font-family: 'Guesswhat', 'IBM Plex Sans Arabic', sans-serif;
   font-weight: 400;
@@ -1752,7 +1785,8 @@ html[dir="ltr"] .homeArt:only-child h3 {
 
   .js .projectStatus i,
   .js .shfliStatus i,
-  .js .nadhifStatus i {
+  .js .nadhifStatus i,
+  .js .inskyStatus i {
     animation: pulse 2.4s ease-in-out infinite;
   }
 
@@ -1847,7 +1881,8 @@ html[dir="ltr"] .homeArt:only-child h3 {
 .ossInvite a,
 .cards article,
 .timeline article,
-.contactLinks a {
+.contactLinks a,
+.inskyCta {
   transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
 }
 
@@ -1858,7 +1893,8 @@ html[dir="ltr"] .homeArt:only-child h3 {
 .nadhifCta b,
 .ossLinks b,
 .ossInvite a b,
-.contactLinks b {
+.contactLinks b,
+.inskyCta b {
   display: inline-flex;
   align-items: center;
   transition: transform 0.18s ease;
@@ -1886,7 +1922,8 @@ html[dir="ltr"] .homeArt:only-child h3 {
 .nadhifCta:hover,
 .ossLinks a:hover,
 .ossInvite a:hover,
-.contactLinks a:hover {
+.contactLinks a:hover,
+.inskyCta:hover {
   transform: translateY(-2px);
 }
 
@@ -1897,7 +1934,8 @@ html[dir="ltr"] .homeArt:only-child h3 {
 .nadhifCta:hover b,
 .ossLinks a:hover b,
 .ossInvite a:hover b,
-.contactLinks a:hover b {
+.contactLinks a:hover b,
+.inskyCta:hover b {
   transform: translateX(-5px);
 }
 
@@ -1908,7 +1946,8 @@ html[dir="ltr"] .shfliCta:hover b,
 html[dir="ltr"] .nadhifCta:hover b,
 html[dir="ltr"] .ossLinks a:hover b,
 html[dir="ltr"] .ossInvite a:hover b,
-html[dir="ltr"] .contactLinks a:hover b {
+html[dir="ltr"] .contactLinks a:hover b,
+html[dir="ltr"] .inskyCta:hover b {
   transform: translateX(5px);
 }
 
@@ -1932,7 +1971,10 @@ html[dir="ltr"] .shfliCopy h3,
 html[dir="ltr"] .nadhifIntro h2,
 html[dir="ltr"] .nadhifTagline,
 html[dir="ltr"] .nadhifCopy h3,
-html[dir="ltr"] .takeIntro h2 {
+html[dir="ltr"] .takeIntro h2,
+html[dir="ltr"] .inskyIntro h2,
+html[dir="ltr"] .inskyTagline,
+html[dir="ltr"] .inskyCopy h3 {
   font-family: 'Instrument Serif', Georgia, serif !important;
   font-weight: 400 !important;
   letter-spacing: -0.01em !important;
@@ -1952,13 +1994,15 @@ html[dir="ltr"] .statement blockquote span {
 html[dir="ltr"] .takeCopy h3,
 html[dir="ltr"] .arabCopy h3,
 html[dir="ltr"] .shfliCopy h3,
-html[dir="ltr"] .nadhifCopy h3 {
+html[dir="ltr"] .nadhifCopy h3,
+html[dir="ltr"] .inskyCopy h3 {
   line-height: 1.25;
 }
 
 html[dir="ltr"] .arabTagline,
 html[dir="ltr"] .shfliTagline,
-html[dir="ltr"] .nadhifTagline {
+html[dir="ltr"] .nadhifTagline,
+html[dir="ltr"] .inskyTagline {
   font-size: 30px;
   line-height: 1.3;
 }
@@ -2027,13 +2071,15 @@ html.i18n-wait body {
   .nadhifGrid,
   .careerGrid,
   .workHead,
-  .ossHead {
+  .ossHead,
+  .inskyGrid {
     gap: 70px;
   }
 
   .arabCopy,
   .shfliCopy,
-  .nadhifCopy {
+  .nadhifCopy,
+  .inskyCopy {
     padding-top: 30px;
   }
 }
@@ -2231,36 +2277,44 @@ html.i18n-wait body {
     letter-spacing: -8px;
   }
 
-  .nadhif {
+  .nadhif,
+.insky {
     padding: 80px 0;
   }
 
-  .nadhifGrid {
+  .nadhifGrid,
+.inskyGrid {
     grid-template-columns: 1fr;
     gap: 30px;
   }
 
-  .nadhifCopy {
+  .nadhifCopy,
+.inskyCopy {
     padding-top: 10px;
   }
 
-  .nadhifCopy h3 {
+  .nadhifCopy h3,
+.inskyCopy h3 {
     font-size: 27px;
   }
 
-  .nadhif:after {
+  .nadhif:after,
+.insky:after {
     letter-spacing: -8px;
   }
 
   .nadhifVideo,
   .nadhifVideoCap,
   .takeVideo,
-  .takeVideoCap {
+  .takeVideoCap,
+  .inskyVideo,
+  .inskyVideoCap {
     max-width: none;
   }
 
   .nadhifVideo,
-  .takeVideo {
+  .takeVideo,
+  .inskyVideo {
     margin-top: 32px;
   }
 
@@ -2297,4 +2351,80 @@ html.i18n-wait body {
     height: auto;
     padding-block: 35px;
   }
+}
+
+/* inSky Section: same layout as Nadhif, night-sky colors */
+.insky {
+  color: #f2f1ee;
+  background: #07080c;
+}
+
+.insky:after {
+  content: "INSKY";
+  color: #ffffff07;
+}
+
+.inskyStatus {
+  color: #f6e6cf;
+  border-color: #ffd6a033;
+}
+
+.inskyStatus i {
+  background: #ffd6a0;
+  box-shadow: 0 0 0 5px #ffd6a01c;
+}
+
+.inskyLabel {
+  color: #a5a8b0;
+  border-color: #ffffff26;
+}
+
+.inskyTagline {
+  color: #dcdad5;
+}
+
+.inskyCopy > p {
+  color: #b4b6bd;
+}
+
+.inskyFeatures span {
+  color: #ffd6a0;
+}
+
+.inskyCta {
+  color: #07080c;
+  background: #f2f1ee;
+}
+
+.inskyCta:hover {
+  background: #ffffff;
+}
+
+.inskyCta b {
+  color: #c77a2e;
+}
+
+.inskyVideo {
+  --art-bg: #050609;
+}
+
+.inskyVideoCap {
+  color: #a5a8b0;
+}
+
+.inskyShorts {
+  color: #a5a8b0;
+  max-width: 460px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.inskyShorts a {
+  color: #f2f1ee;
+  border-bottom: 1px solid #f2f1ee55;
+}
+
+.inskyShorts a:hover {
+  border-bottom-color: #ffd6a0;
 }
