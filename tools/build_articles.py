@@ -777,7 +777,8 @@ def ld_article(a, lang):
         yid = v['youtube_id']
         thumbs = ([abs_url(poster)] if poster else []) + ['https://i.ytimg.com/vi/%s/hqdefault.jpg' % yid]
         video = {'@type': 'VideoObject', '@id': video_ld_id(a, v), 'name': v['title'],
-                 'description': v['description'], 'thumbnailUrl': thumbs, 'uploadDate': v['upload_date'],
+                 'description': v['description'], 'thumbnailUrl': thumbs,
+                 'uploadDate': v['upload_date'] if 'T' in v['upload_date'] else v['upload_date'] + 'T00:00:00+00:00',
                  'embedUrl': 'https://www.youtube.com/embed/%s' % yid,
                  'url': 'https://www.youtube.com/watch?v=%s' % yid,
                  'inLanguage': v.get('language', DEFAULT),
