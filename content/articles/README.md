@@ -36,7 +36,7 @@ An article belongs to one of two groups, set by `group` in `meta.json`:
 - **`product`** (the default): a product of the Alhamou team (Nadhif, TakeCar,
   Arab Solutions) or one Emad Alhamou helped build (Shfli). These appear on
   the home page in the Articles section.
-- **`tool`**: a personal open-source tool (OpenBlock, RemoteDesk, pinFiy,
+- **`tool`**: a personal open-source tool (Mousify, OpenBlock, RemoteDesk, pinFiy,
   closeAll, SafeShare, TopMovies, moveMouse, Haki). It is linked from its own
   card in the home page's open-source section ("Read the article"), not from
   the Articles section.

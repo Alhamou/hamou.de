@@ -5,9 +5,53 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/articles/"/>
   <id>https://hamou.de/articles/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>How Mousify opens files, clicks and types on your Mac by voice</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/articles/mousify/"/>
+    <id>https://hamou.de/articles/mousify/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>“Open the latest screenshot on my desktop.” Then, once it appears, “Show me the one before that.” Mousify remembers which file it just opened, so you can keep going without saying the filename. A second pointer shows where it clicks, and its answers appear in writing.</summary>
+    <content type="html">&lt;h2 id=&quot;which-screenshot-is-the-one-before-that&quot;&gt;Which screenshot is “the one before that”?&lt;/h2&gt;
+&lt;p&gt;Imagine taking a dozen screenshots while testing an app. You want the one just before an error appeared. The filenames all look alike, but you remember the order.&lt;/p&gt;
+&lt;p&gt;Tap the right &lt;code&gt;⌥ Option&lt;/code&gt; key once and ask Mousify to open the latest screenshot on your desktop. Pause, and it gets to work. Tap again and say “Open the one before that.” Mousify keeps a short record of what you asked, what it did and where it ended up. That gives it a reference point for “before.”&lt;/p&gt;
+&lt;p&gt;You can also ask a question about the window in front of you. On a page listing several products, try “Which one is cheapest?” If Mousify can read the names and prices, it can show the answer in a small panel you can drag anywhere on screen. Even when you speak, the reply stays in writing.&lt;/p&gt;
+&lt;h2 id=&quot;what-mousify-can-see&quot;&gt;What Mousify can see&lt;/h2&gt;
+&lt;p&gt;Mousify uses the macOS Accessibility API to build a text description of the active window. It might contain a filename in Finder, the label on a button and the position of a text field. Mousify assigns each item a number so the model can select a button by its ID.&lt;/p&gt;
+&lt;p&gt;When the model chooses a button, Mousify first tries to press it through Accessibility. A black arrow with a white outline glides to the target so you can follow along. If an action requires a simulated mouse click, the app puts your pointer back where it was.&lt;/p&gt;
+&lt;p&gt;That approach has limits. Mousify can find a photo by its filename and date without knowing what the photo shows. If another app draws its own buttons and supplies no labels, Mousify may have trouble telling them apart.&lt;/p&gt;
+&lt;h2 id=&quot;when-does-it-ask-for-permission&quot;&gt;When does it ask for permission?&lt;/h2&gt;
+&lt;p&gt;The shield menu offers four confirmation modes. In the default &lt;strong&gt;Balanced&lt;/strong&gt; mode, Mousify asks for approval when it recognizes an action such as sending a message, moving a file or deleting it. &lt;strong&gt;Careful&lt;/strong&gt; adds prompts for actions such as saving and closing windows.&lt;/p&gt;
+&lt;p&gt;If it picks the wrong file, tap the right &lt;code&gt;⌥&lt;/code&gt; key or the stop button in the panel to interrupt the task. You can then narrow your request to a particular filename or time.&lt;/p&gt;
+&lt;h2 id=&quot;what-leaves-your-mac&quot;&gt;What leaves your Mac?&lt;/h2&gt;
+&lt;p&gt;According to the &lt;a href=&quot;https://github.com/Alhamou/mousify#privacy&quot;&gt;project documentation&lt;/a&gt;, Mousify sends your voice while listening and a text description of the window to Google or OpenAI, depending on the engine you select. It uses your own API key, and your provider may charge for usage.&lt;/p&gt;
+&lt;p&gt;That text can include filenames and messages. When you ask Mousify to read a page, it can also retrieve text beyond the part currently in view. Keep that in mind before using it with private documents.&lt;/p&gt;
+&lt;h2 id=&quot;installation-and-a-first-command&quot;&gt;Installation and a first command&lt;/h2&gt;
+&lt;p&gt;Download the DMG from &lt;a href=&quot;https://github.com/Alhamou/mousify/releases/latest&quot;&gt;GitHub Releases&lt;/a&gt; and drag Mousify into Applications. It runs on Apple silicon Macs with macOS 14 or later. Follow the instructions in the repository to configure a Gemini or OpenAI key, then grant Microphone and Accessibility access.&lt;/p&gt;
+&lt;p&gt;For a first try, say “Open Notes,” then “Type a shopping list.” Watch the pointer and the panel to see where the text will go. Emad Alhamou publishes the &lt;a href=&quot;https://github.com/Alhamou/mousify&quot;&gt;Swift source code&lt;/a&gt; under the MIT license.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;frequently-asked-questions&quot;&gt;
+&lt;h2 id=&quot;frequently-asked-questions&quot;&gt;Frequently asked questions&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Does Mousify understand Syrian Arabic?&lt;/h3&gt;
+&lt;p&gt;Yes. It supports commands in English and Arabic, including Syrian expressions such as “سكّرها” (close it) and “اللي بعدها” (the next one). You can choose the interface language from the menu bar.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Can I type a request?&lt;/h3&gt;
+&lt;p&gt;Yes. Select the keyboard icon in the panel, type a request and press Return. The answer appears in the same panel.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Does Mousify work offline?&lt;/h3&gt;
+&lt;p&gt;It needs an internet connection and your own API key. You can switch between Gemini Live, Gemini Flash and OpenAI Realtime in the shield menu.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;How does Mousify differ from Haki?&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;/articles/haki/&quot;&gt;Haki&lt;/a&gt; transcribes your words at the cursor. Mousify interprets them as a request. It can open an app and type in it, or answer a question about the active window.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>inSky: give someone you love a real star, or a moment of the Moon</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/articles/insky/"/>

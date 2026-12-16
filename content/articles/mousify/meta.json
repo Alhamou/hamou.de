@@ -1,0 +1,22 @@
+{
+  "slug": "mousify",
+  "group": "tool",
+  "order": 0,
+  "date_published": "2026-12-16",
+  "date_modified": "2026-12-16",
+  "theme": { "bg": "#191c23", "accent": "#a1d9ff", "fg": "#f6f8fc" },
+  "mark": "MOUSIFY",
+  "icon": "oss/mousify.png",
+  "product": {
+    "name": "Mousify",
+    "category": "UtilitiesApplication",
+    "publisher": "person",
+    "operating_system": "macOS 14 or later",
+    "requirements": "Apple silicon, Gemini or OpenAI API key, Microphone and Accessibility permissions",
+    "since": "2026-12",
+    "url": { "en": "https://github.com/Alhamou/mousify" },
+    "repo": "https://github.com/Alhamou/mousify",
+    "license": { "name": "MIT", "url": "https://opensource.org/license/mit" },
+    "language": ["Swift"]
+  }
+}

@@ -5,9 +5,53 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/de/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/"/>
   <id>https://hamou.de/de/articles/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/mousify/"/>
+    <id>https://hamou.de/de/articles/mousify/</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>„Open the latest screenshot on my desktop.“ Sobald das Bild erscheint, genügt „Show me the one before that.“ Mousify merkt sich, welche Datei es gerade geöffnet hat. Ein zweiter Mauszeiger zeigt dir, wohin die App klickt. Antworten erscheinen als Text.</summary>
+    <content type="html">&lt;h2 id=&quot;welcher-screenshot-ist-der-davor&quot;&gt;Welcher Screenshot ist „der davor“?&lt;/h2&gt;
+&lt;p&gt;Beim Testen einer App hast du ein Dutzend Screenshots gemacht. Jetzt suchst du den letzten vor einer Fehlermeldung. Die Dateinamen sehen fast gleich aus, aber an die Reihenfolge erinnerst du dich.&lt;/p&gt;
+&lt;p&gt;Drück einmal die rechte &lt;code&gt;⌥ Option&lt;/code&gt;-Taste und bitte Mousify auf Englisch oder Arabisch, den neuesten Screenshot auf dem Schreibtisch zu öffnen. Sobald du eine Sprechpause machst, legt die App los. Drück die Taste noch einmal und sag „Open the one before that“. Mousify merkt sich für kurze Zeit, was du gefragt hast, welche Schritte es ausgeführt und welche Datei es zuletzt geöffnet hat. So kann es „the one before that“ zuordnen.&lt;/p&gt;
+&lt;p&gt;Du kannst auch Fragen zum aktiven Fenster stellen. Auf einer Seite mit mehreren Angeboten kannst du etwa fragen „Which one is cheapest?“ Wenn Mousify die Produktnamen und Preise lesen kann, zeigt es die Antwort in einem kleinen Fenster an. Das Fenster lässt sich frei verschieben. Auch auf gesprochene Fragen antwortet Mousify schriftlich.&lt;/p&gt;
+&lt;h2 id=&quot;was-mousify-auf-dem-bildschirm-erkennt&quot;&gt;Was Mousify auf dem Bildschirm erkennt&lt;/h2&gt;
+&lt;p&gt;Über die Bedienungshilfen von macOS erstellt Mousify eine Textbeschreibung des aktiven Fensters. Darin stehen etwa ein Dateiname im Finder, die Beschriftung einer Schaltfläche und die Position eines Textfelds. Jedes Element bekommt eine Nummer. Anhand dieser Nummer kann das Modell eine Schaltfläche auswählen.&lt;/p&gt;
+&lt;p&gt;Mousify versucht zunächst, die Schaltfläche über die Bedienungshilfen zu betätigen. Ein schwarzer Pfeil mit weißem Rand bewegt sich zum Ziel, damit du die einzelnen Schritte verfolgen kannst. Muss die App einen Mausklick simulieren, setzt sie deinen Mauszeiger anschließend an die ursprüngliche Stelle zurück.&lt;/p&gt;
+&lt;p&gt;Das Verfahren hat Grenzen. Mousify kann ein Foto anhand des Dateinamens und des Datums finden, ohne den Bildinhalt zu kennen. Zeichnet eine andere App ihre Schaltflächen selbst und liefert keine Beschriftungen, kann Mousify sie unter Umständen nur schwer auseinanderhalten.&lt;/p&gt;
+&lt;h2 id=&quot;wann-fragt-die-app-nach&quot;&gt;Wann fragt die App nach?&lt;/h2&gt;
+&lt;p&gt;Über das Schildsymbol kannst du zwischen vier Stufen wählen. In der Voreinstellung &lt;strong&gt;Balanced&lt;/strong&gt; fragt Mousify nach deiner Zustimmung, wenn es erkennt, dass es etwa eine Nachricht verschicken oder eine Datei verschieben oder löschen soll. Bei &lt;strong&gt;Careful&lt;/strong&gt; fragt es auch vor dem Speichern oder Schließen eines Fensters nach.&lt;/p&gt;
+&lt;p&gt;Hat Mousify die falsche Datei ausgewählt, kannst du den Vorgang mit der rechten &lt;code&gt;⌥&lt;/code&gt;-Taste oder der Stopptaste im Fenster unterbrechen. Gib beim nächsten Versuch zum Beispiel einen Teil des Dateinamens oder eine Uhrzeit an.&lt;/p&gt;
+&lt;h2 id=&quot;welche-daten-verlassen-den-mac&quot;&gt;Welche Daten verlassen den Mac?&lt;/h2&gt;
+&lt;p&gt;Laut &lt;a href=&quot;https://github.com/Alhamou/mousify#privacy&quot;&gt;Projektdokumentation&lt;/a&gt; sendet Mousify während der Spracheingabe deine Stimme sowie eine Textbeschreibung des Fensters an Google oder OpenAI. Welcher Anbieter die Daten erhält, hängt vom gewählten Modell ab. Du verwendest deinen eigenen API-Schlüssel. Dabei können Kosten entstehen.&lt;/p&gt;
+&lt;p&gt;Die Beschreibung kann Dateinamen und Nachrichten enthalten. Wenn du Mousify bittest, eine Seite zu lesen, kann die App auch Text außerhalb des sichtbaren Ausschnitts abrufen. Das solltest du bei vertraulichen Dokumenten berücksichtigen.&lt;/p&gt;
+&lt;h2 id=&quot;installation-und-erster-sprachbefehl&quot;&gt;Installation und erster Sprachbefehl&lt;/h2&gt;
+&lt;p&gt;Lade die DMG-Datei von &lt;a href=&quot;https://github.com/Alhamou/mousify/releases/latest&quot;&gt;GitHub Releases&lt;/a&gt; herunter und zieh Mousify in den Ordner „Programme“. Die App läuft auf Macs mit Apple-Chip ab macOS 14. Richte nach der Anleitung im Repository einen API-Schlüssel für Gemini oder OpenAI ein und erlaube den Zugriff auf Mikrofon und Bedienungshilfen.&lt;/p&gt;
+&lt;p&gt;Sag zum Ausprobieren „Open Notes“ und anschließend „Type a shopping list“. Am Pfeil und im kleinen Fenster kannst du verfolgen, wo der Text landet. Emad Alhamou veröffentlicht den &lt;a href=&quot;https://github.com/Alhamou/mousify&quot;&gt;Swift-Quellcode&lt;/a&gt; unter der MIT-Lizenz.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;haeufige-fragen&quot;&gt;
+&lt;h2 id=&quot;haeufige-fragen&quot;&gt;Häufige Fragen&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Welche Sprachen versteht Mousify?&lt;/h3&gt;
+&lt;p&gt;Mousify versteht Englisch und Arabisch, auch syrische Ausdrücke wie „سكّرها“ (schließ sie) und „اللي بعدها“ (die nächste). Die Sprache der Benutzeroberfläche kannst du in der Menüleiste wählen.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Kann ich einen Befehl eintippen?&lt;/h3&gt;
+&lt;p&gt;Ja. Klick auf das Tastatursymbol im Fenster, gib deinen Auftrag ein und drück die Eingabetaste. Die Antwort erscheint im selben Fenster.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Funktioniert Mousify offline?&lt;/h3&gt;
+&lt;p&gt;Die App braucht eine Internetverbindung und einen eigenen API-Schlüssel. Über das Schildsymbol kannst du zwischen Gemini Live, Gemini Flash und OpenAI Realtime wechseln.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Wie unterscheidet sich Mousify von Haki?&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;/de/articles/haki/&quot;&gt;Haki&lt;/a&gt; fügt deine gesprochenen Worte als Text an der Cursorposition ein. Mousify versteht sie als Auftrag. Es kann eine App öffnen und darin schreiben oder eine Frage zum aktiven Fenster beantworten.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>inSky: Schenk einem lieben Menschen einen echten Stern oder einen Moment des Mondes</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/insky/"/>

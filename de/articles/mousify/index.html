@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Mousify für Mac – Sprachsteuerung auf Englisch und Arabisch</title>
+  <meta name="description" content="Mousify ist eine Open-Source-App für den Mac. Sie liest das aktive Fenster aus, klickt und tippt auf Zuruf und versteht Befehle auf Englisch und Arabisch.">
+  <meta name="author" content="Emad Alhamou">
+  <meta name="keywords" content="Mousify, Sprachsteuerung Mac, arabische Sprachbefehle, syrisches Arabisch, macOS Bedienungshilfen, Swift, Gemini, OpenAI">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#12130f">
+  <link rel="canonical" href="https://hamou.de/de/articles/mousify/">
+  <link rel="alternate" hreflang="en" href="https://hamou.de/articles/mousify/">
+  <link rel="alternate" hreflang="de" href="https://hamou.de/de/articles/mousify/">
+  <link rel="alternate" hreflang="ar" href="https://hamou.de/ar/articles/mousify/">
+  <link rel="alternate" hreflang="x-default" href="https://hamou.de/articles/mousify/">
+  <link rel="alternate" type="text/markdown" href="/de/articles/mousify/index.md" title="Markdown">
+  <link rel="alternate" type="application/atom+xml" href="/de/articles/feed.xml" title="Atom-Feed">
+  <meta property="og:site_name" content="Emad Alhamou">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta property="og:url" content="https://hamou.de/de/articles/mousify/">
+  <meta property="og:title" content="Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt">
+  <meta property="og:description" content="Mousify ist eine Open-Source-App für den Mac. Sie liest das aktive Fenster aus, klickt und tippt auf Zuruf und versteht Befehle auf Englisch und Arabisch.">
+  <meta property="og:image" content="https://hamou.de/de/articles/mousify/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta property="article:author" content="https://hamou.de/">
+  <meta property="article:section" content="Open-Source-Tool">
+  <meta property="article:tag" content="Mousify">
+  <meta property="article:tag" content="Sprachsteuerung Mac">
+  <meta property="article:tag" content="arabische Sprachbefehle">
+  <meta property="article:tag" content="syrisches Arabisch">
+  <meta property="article:tag" content="macOS Bedienungshilfen">
+  <meta property="article:tag" content="Swift">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt">
+  <meta name="twitter:description" content="Mousify ist eine Open-Source-App für den Mac. Sie liest das aktive Fenster aus, klickt und tippt auf Zuruf und versteht Befehle auf Englisch und Arabisch.">
+  <meta name="twitter:image" content="https://hamou.de/de/articles/mousify/og.jpg">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=1aa28f11">
+  <link rel="stylesheet" href="/articles/article.css?v=b058ca98">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://hamou.de/#website",
+      "url": "https://hamou.de/",
+      "name": "Emad Alhamou",
+      "inLanguage": [
+        "ar",
+        "en",
+        "de"
+      ],
+      "publisher": {
+        "@id": "https://hamou.de/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hamou.de/#person",
+      "name": "Emad Alhamou",
+      "alternateName": "عماد الحمو",
+      "url": "https://hamou.de/",
+      "jobTitle": "Founder & Product Builder",
+      "knowsLanguage": [
+        "ar",
+        "de",
+        "en"
+      ],
+      "sameAs": [
+        "https://github.com/Alhamou",
+        "https://www.youtube.com/@emadalhamo"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hamou.de/#alhamou",
+      "name": "Alhamou",
+      "alternateName": "شركة الحمو",
+      "url": "https://hamou.de/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://hamou.de/android-chrome-512x512.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://hamou.de/de/articles/mousify/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://hamou.de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Artikel",
+          "item": "https://hamou.de/de/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mousify",
+          "item": "https://hamou.de/de/articles/mousify/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hamou.de/de/articles/mousify/#webpage",
+      "url": "https://hamou.de/de/articles/mousify/",
+      "name": "Mousify für Mac – Sprachsteuerung auf Englisch und Arabisch",
+      "description": "Mousify ist eine Open-Source-App für den Mac. Sie liest das aktive Fenster aus, klickt und tippt auf Zuruf und versteht Befehle auf Englisch und Arabisch.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://hamou.de/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://hamou.de/de/articles/mousify/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://hamou.de/de/articles/mousify/#primaryimage"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://hamou.de/de/articles/mousify/#primaryimage",
+      "url": "https://hamou.de/de/articles/mousify/og.jpg",
+      "contentUrl": "https://hamou.de/de/articles/mousify/og.jpg",
+      "width": 1200,
+      "height": 630,
+      "caption": "Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://hamou.de/de/articles/mousify/#article",
+      "headline": "Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt",
+      "description": "Mousify ist eine Open-Source-App für den Mac. Sie liest das aktive Fenster aus, klickt und tippt auf Zuruf und versteht Befehle auf Englisch und Arabisch.",
+      "abstract": "„Open the latest screenshot on my desktop.“ Sobald das Bild erscheint, genügt „Show me the one before that.“ Mousify merkt sich, welche Datei es gerade geöffnet hat. Ein zweiter Mauszeiger zeigt dir, wohin die App klickt. Antworten erscheinen als Text.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@id": "https://hamou.de/#person"
+      },
+      "publisher": {
+        "@id": "https://hamou.de/#alhamou"
+      },
+      "copyrightHolder": {
+        "@id": "https://hamou.de/#person"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://hamou.de/de/articles/mousify/#webpage"
+      },
+      "image": [
+        "https://hamou.de/de/articles/mousify/og.jpg"
+      ],
+      "articleSection": "Open-Source-Tool",
+      "wordCount": 666,
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Mousify",
+        "Sprachsteuerung Mac",
+        "arabische Sprachbefehle",
+        "syrisches Arabisch",
+        "macOS Bedienungshilfen",
+        "Swift",
+        "Gemini",
+        "OpenAI"
+      ],
+      "about": {
+        "@id": "https://hamou.de/articles/mousify/#software"
+      },
+      "translationOfWork": {
+        "@id": "https://hamou.de/articles/mousify/#article"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://hamou.de/articles/mousify/#software",
+      "name": "Mousify",
+      "url": "https://github.com/Alhamou/mousify",
+      "applicationCategory": "UtilitiesApplication",
+      "image": "https://hamou.de/oss/mousify.png",
+      "author": {
+        "@id": "https://hamou.de/#person"
+      },
+      "operatingSystem": "macOS 14 or later",
+      "softwareRequirements": "Apple silicon, Gemini or OpenAI API key, Microphone and Accessibility permissions",
+      "description": "Ein quelloffener Sprachassistent für den Mac, der das aktive Fenster ausliest und Befehle auf Englisch und Arabisch ausführt. Dafür nutzt er deinen eigenen API-Schlüssel von Google oder OpenAI.",
+      "license": "https://opensource.org/license/mit",
+      "sameAs": [
+        "https://github.com/Alhamou/mousify"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://hamou.de/articles/mousify/#source",
+      "name": "Mousify source code",
+      "codeRepository": "https://github.com/Alhamou/mousify",
+      "targetProduct": {
+        "@id": "https://hamou.de/articles/mousify/#software"
+      },
+      "author": {
+        "@id": "https://hamou.de/#person"
+      },
+      "programmingLanguage": [
+        "Swift"
+      ],
+      "license": "https://opensource.org/license/mit"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://hamou.de/de/articles/mousify/#faq",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://hamou.de/de/articles/mousify/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welche Sprachen versteht Mousify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mousify versteht Englisch und Arabisch, auch syrische Ausdrücke wie „سكّرها“ (schließ sie) und „اللي بعدها“ (die nächste). Die Sprache der Benutzeroberfläche kannst du in der Menüleiste wählen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich einen Befehl eintippen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Klick auf das Tastatursymbol im Fenster, gib deinen Auftrag ein und drück die Eingabetaste. Die Antwort erscheint im selben Fenster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert Mousify offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die App braucht eine Internetverbindung und einen eigenen API-Schlüssel. Über das Schildsymbol kannst du zwischen Gemini Live, Gemini Flash und OpenAI Realtime wechseln."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie unterscheidet sich Mousify von Haki?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Haki (/de/articles/haki/) fügt deine gesprochenen Worte als Text an der Cursorposition ein. Mousify versteht sie als Auftrag. Es kann eine App öffnen und darin schreiben oder eine Frage zum aktiven Fenster beantworten."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skipLink" href="#main">Zum Inhalt springen</a>
+  <header>
+    <nav class="nav container" aria-label="Hauptnavigation">
+      <a class="brand" href="/?lang=de" aria-label="Startseite"><span>EA</span> Emad Alhamou</a>
+      <div class="links">
+        <a href="/?lang=de">Startseite</a>
+        <a href="/de/articles/">Artikel</a>
+      </div>
+      <a class="navCta" href="/?lang=de#contact">Kontakt</a>
+    </nav>
+  </header>
+  <main id="main">
+  <article class="art" style="--art-bg:#191c23;--art-accent:#a1d9ff;--art-fg:#f6f8fc">
+    <header class="artHero noVideo" data-mark="MOUSIFY">
+      <div class="container artHeroIn">
+        <nav class="crumbs" aria-label="Brotkrümelnavigation"><ol><li><a href="/?lang=de">Startseite</a></li><li><a href="/de/articles/">Artikel</a></li><li aria-current="page">Mousify</li></ol></nav>
+        <p class="artKicker"><img src="/oss/mousify.png" width="40" height="40" alt="">Open-Source-Tool</p>
+        <h1>Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt</h1>
+        <p class="artDek">„Open the latest screenshot on my desktop.“ Sobald das Bild erscheint, genügt „Show me the one before that.“ Mousify merkt sich, welche Datei es gerade geöffnet hat. Ein zweiter Mauszeiger zeigt dir, wohin die App klickt. Antworten erscheinen als Text.</p>
+        <div class="artMeta"><span class="artAuthor"><span class="mono" aria-hidden="true">EA</span><span><b>Emad Alhamou</b><small>Gründer &amp; Produktentwickler</small></span></span><span>Veröffentlicht am <time datetime="2026-12-16">16. Dezember 2026</time></span><span>4 Min. Lesezeit</span><span class="artLangs">Auch auf: <a href="/articles/mousify/" hreflang="en" lang="en">English</a> · <a href="/ar/articles/mousify/" hreflang="ar" lang="ar">العربية</a></span></div>
+      </div>
+    </header>
+    <div class="container artGrid">
+      <aside class="artToc" aria-labelledby="toc-title"><p class="label" id="toc-title">Auf dieser Seite</p><ol><li><a href="#welcher-screenshot-ist-der-davor">Welcher Screenshot ist „der davor“?</a></li><li><a href="#was-mousify-auf-dem-bildschirm-erkennt">Was Mousify auf dem Bildschirm erkennt</a></li><li><a href="#wann-fragt-die-app-nach">Wann fragt die App nach?</a></li><li><a href="#welche-daten-verlassen-den-mac">Welche Daten verlassen den Mac?</a></li><li><a href="#installation-und-erster-sprachbefehl">Installation und erster Sprachbefehl</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li></ol></aside>
+      <div class="artBody">
+<h2 id="welcher-screenshot-ist-der-davor">Welcher Screenshot ist „der davor“?</h2>
+<p>Beim Testen einer App hast du ein Dutzend Screenshots gemacht. Jetzt suchst du den letzten vor einer Fehlermeldung. Die Dateinamen sehen fast gleich aus, aber an die Reihenfolge erinnerst du dich.</p>
+<p>Drück einmal die rechte <code>⌥ Option</code>-Taste und bitte Mousify auf Englisch oder Arabisch, den neuesten Screenshot auf dem Schreibtisch zu öffnen. Sobald du eine Sprechpause machst, legt die App los. Drück die Taste noch einmal und sag „Open the one before that“. Mousify merkt sich für kurze Zeit, was du gefragt hast, welche Schritte es ausgeführt und welche Datei es zuletzt geöffnet hat. So kann es „the one before that“ zuordnen.</p>
+<p>Du kannst auch Fragen zum aktiven Fenster stellen. Auf einer Seite mit mehreren Angeboten kannst du etwa fragen „Which one is cheapest?“ Wenn Mousify die Produktnamen und Preise lesen kann, zeigt es die Antwort in einem kleinen Fenster an. Das Fenster lässt sich frei verschieben. Auch auf gesprochene Fragen antwortet Mousify schriftlich.</p>
+<h2 id="was-mousify-auf-dem-bildschirm-erkennt">Was Mousify auf dem Bildschirm erkennt</h2>
+<p>Über die Bedienungshilfen von macOS erstellt Mousify eine Textbeschreibung des aktiven Fensters. Darin stehen etwa ein Dateiname im Finder, die Beschriftung einer Schaltfläche und die Position eines Textfelds. Jedes Element bekommt eine Nummer. Anhand dieser Nummer kann das Modell eine Schaltfläche auswählen.</p>
+<p>Mousify versucht zunächst, die Schaltfläche über die Bedienungshilfen zu betätigen. Ein schwarzer Pfeil mit weißem Rand bewegt sich zum Ziel, damit du die einzelnen Schritte verfolgen kannst. Muss die App einen Mausklick simulieren, setzt sie deinen Mauszeiger anschließend an die ursprüngliche Stelle zurück.</p>
+<p>Das Verfahren hat Grenzen. Mousify kann ein Foto anhand des Dateinamens und des Datums finden, ohne den Bildinhalt zu kennen. Zeichnet eine andere App ihre Schaltflächen selbst und liefert keine Beschriftungen, kann Mousify sie unter Umständen nur schwer auseinanderhalten.</p>
+<h2 id="wann-fragt-die-app-nach">Wann fragt die App nach?</h2>
+<p>Über das Schildsymbol kannst du zwischen vier Stufen wählen. In der Voreinstellung <strong>Balanced</strong> fragt Mousify nach deiner Zustimmung, wenn es erkennt, dass es etwa eine Nachricht verschicken oder eine Datei verschieben oder löschen soll. Bei <strong>Careful</strong> fragt es auch vor dem Speichern oder Schließen eines Fensters nach.</p>
+<p>Hat Mousify die falsche Datei ausgewählt, kannst du den Vorgang mit der rechten <code>⌥</code>-Taste oder der Stopptaste im Fenster unterbrechen. Gib beim nächsten Versuch zum Beispiel einen Teil des Dateinamens oder eine Uhrzeit an.</p>
+<h2 id="welche-daten-verlassen-den-mac">Welche Daten verlassen den Mac?</h2>
+<p>Laut <a href="https://github.com/Alhamou/mousify#privacy">Projektdokumentation</a> sendet Mousify während der Spracheingabe deine Stimme sowie eine Textbeschreibung des Fensters an Google oder OpenAI. Welcher Anbieter die Daten erhält, hängt vom gewählten Modell ab. Du verwendest deinen eigenen API-Schlüssel. Dabei können Kosten entstehen.</p>
+<p>Die Beschreibung kann Dateinamen und Nachrichten enthalten. Wenn du Mousify bittest, eine Seite zu lesen, kann die App auch Text außerhalb des sichtbaren Ausschnitts abrufen. Das solltest du bei vertraulichen Dokumenten berücksichtigen.</p>
+<h2 id="installation-und-erster-sprachbefehl">Installation und erster Sprachbefehl</h2>
+<p>Lade die DMG-Datei von <a href="https://github.com/Alhamou/mousify/releases/latest">GitHub Releases</a> herunter und zieh Mousify in den Ordner „Programme“. Die App läuft auf Macs mit Apple-Chip ab macOS 14. Richte nach der Anleitung im Repository einen API-Schlüssel für Gemini oder OpenAI ein und erlaube den Zugriff auf Mikrofon und Bedienungshilfen.</p>
+<p>Sag zum Ausprobieren „Open Notes“ und anschließend „Type a shopping list“. Am Pfeil und im kleinen Fenster kannst du verfolgen, wo der Text landet. Emad Alhamou veröffentlicht den <a href="https://github.com/Alhamou/mousify">Swift-Quellcode</a> unter der MIT-Lizenz.</p>
+<section class="artFaq" aria-labelledby="haeufige-fragen">
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<div class="artQ">
+<h3>Welche Sprachen versteht Mousify?</h3>
+<p>Mousify versteht Englisch und Arabisch, auch syrische Ausdrücke wie „سكّرها“ (schließ sie) und „اللي بعدها“ (die nächste). Die Sprache der Benutzeroberfläche kannst du in der Menüleiste wählen.</p>
+</div>
+<div class="artQ">
+<h3>Kann ich einen Befehl eintippen?</h3>
+<p>Ja. Klick auf das Tastatursymbol im Fenster, gib deinen Auftrag ein und drück die Eingabetaste. Die Antwort erscheint im selben Fenster.</p>
+</div>
+<div class="artQ">
+<h3>Funktioniert Mousify offline?</h3>
+<p>Die App braucht eine Internetverbindung und einen eigenen API-Schlüssel. Über das Schildsymbol kannst du zwischen Gemini Live, Gemini Flash und OpenAI Realtime wechseln.</p>
+</div>
+<div class="artQ">
+<h3>Wie unterscheidet sich Mousify von Haki?</h3>
+<p><a href="/de/articles/haki/">Haki</a> fügt deine gesprochenen Worte als Text an der Cursorposition ein. Mousify versteht sie als Auftrag. Es kann eine App öffnen und darin schreiben oder eine Frage zum aktiven Fenster beantworten.</p>
+</div>
+</section>
+      <aside class="artProduct" aria-labelledby="product-title">
+        <img src="/oss/mousify.png" width="72" height="72" alt="" loading="lazy">
+        <div>
+          <p class="label">Zum Tool</p>
+          <p class="artProductName" id="product-title">Mousify</p>
+          <p>Ein quelloffener Sprachassistent für den Mac, der das aktive Fenster ausliest und Befehle auf Englisch und Arabisch ausführt. Dafür nutzt er deinen eigenen API-Schlüssel von Google oder OpenAI.</p>
+          <ul class="artFacts"><li>Seit Dezember 2026</li><li>macOS 14 oder neuer · Apple-Chip · API-Schlüssel für Gemini oder OpenAI · Zugriff auf Mikrofon und Bedienungshilfen · MIT-Lizenz</li></ul>
+          <p class="artActions"><a class="artBtn" href="https://github.com/Alhamou/mousify">Auf GitHub ansehen <b><svg class="icon-arr" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3.5 8.5L8.5 3.5M8.5 3.5H4.5M8.5 3.5V7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a></p>
+        </div>
+      </aside>
+      </div>
+    </div>
+  </article>
+  <section class="container artMore" aria-labelledby="more-title">
+    <p class="label" id="more-title">Weitere Artikel</p>
+    <div class="artList">
+<a class="artCard" href="/de/articles/openblock/" style="--art-bg:#0c1a36;--art-accent:#7db7ff;--art-fg:#f1f5ff">
+  <span class="artCardTop"><img src="/oss/openblock.png" width="56" height="56" alt="" loading="lazy"><span>Open-Source-Tool</span></span>
+  <span class="artCardBody">
+    <h3 class="artCardTitle">OpenBlock: ein Open-Source-Werbeblocker für Safari auf dem Mac, ohne Tracking</h3>
+    <span class="artCardDek">OpenBlock blockiert Werbung und Tracker in Safari auf deinem Mac. Der Blocker lädt echte Filterlisten, wandelt sie in Safaris eigenes Regelformat um und überlässt Safari die Durchsetzung, sodass nichts zwischen dir und dem Web steht. Der Code ist offen unter der <span class="nb">GPL-3.0-Lizenz.</span></span>
+    <span class="artCardMeta"><time datetime="2026-11-08">8. November 2026</time> · 4 Min. Lesezeit</span>
+  </span>
+</a>
+<a class="artCard" href="/de/articles/remotedesk/" style="--art-bg:#12143a;--art-accent:#5ccfff;--art-fg:#eef1ff">
+  <span class="artCardTop"><img src="/oss/remotedesk.png" width="56" height="56" alt="" loading="lazy"><span>Open-Source-Tool</span></span>
+  <span class="artCardBody">
+    <h3 class="artCardTitle">RemoteDesk: ein Open-Source-Remotedesktop von Mac zu Mac für dein lokales Netzwerk</h3>
+    <span class="artCardDek">RemoteDesk teilt den Bildschirm eines Macs und lässt dich ihn von einem anderen Mac über dein lokales Netzwerk steuern. Es nimmt den Bildschirm mit ScreenCaptureKit auf, komprimiert ihn mit Hardware-H.264 und sendet ihn über TCP. Es hat weder Verschlüsselung noch Anmeldung und ist deshalb nur für vertrauenswürdige private Netze gedacht. Der Code ist offen unter der MIT-Lizenz.</span>
+    <span class="artCardMeta"><time datetime="2026-11-08">8. November 2026</time> · 6 Min. Lesezeit</span>
+  </span>
+</a>
+<a class="artCard" href="/de/articles/pinfiy/" style="--art-bg:#2a1f0a;--art-accent:#f3c15b;--art-fg:#fff6e0">
+  <span class="artCardTop"><img src="/oss/pinfiy.png" width="56" height="56" alt="" loading="lazy"><span>Open-Source-Tool</span></span>
+  <span class="artCardBody">
+    <h3 class="artCardTitle">pinFiy: farbige Haftnotizen für den Mac, mit einer kleinen Pinnnadel in der Menüleiste</h3>
+    <span class="artCardDek">pinFiy gibt deinem Mac farbige Haftnotizen, die hinter einer kleinen Pinnnadel in der Menüleiste wohnen. Jede Notiz ist ein eigenes Fenster, arabischer Text läuft von rechts nach links und englischer von links nach rechts, und eine angeheftete Notiz bleibt über deinen anderen Fenstern. Es gibt kein Konto, keine Cloud-Synchronisation und keinen Netzwerkzugriff. Der Code ist offen unter der MIT-Lizenz.</span>
+    <span class="artCardMeta"><time datetime="2026-11-08">8. November 2026</time> · 4 Min. Lesezeit</span>
+  </span>
+</a>
+    </div>
+  </section>
+  </main>
+  <footer class="container">
+    <a class="brand" href="/?lang=de"><span>EA</span> Emad Alhamou</a>
+    <p>Founder &amp; Product Builder</p>
+    <label class="langPick"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></svg><select id="langSelect" aria-label="Sprache" data-nav><option value="/articles/mousify/" lang="en">English</option><option value="/de/articles/mousify/" lang="de" selected>Deutsch</option><option value="/ar/articles/mousify/" lang="ar">العربية</option></select><svg class="chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
+    <p>© 2026</p>
+  </footer>
+  <script src="/video.js?v=6b57a398"></script>
+  <script src="/articles/article.js?v=d9035dc0"></script>
+</body>
+</html>

@@ -27,8 +27,9 @@ Articles are static pages in English, German and Arabic (where a translation exi
 
 ## Open source
 
-- [GitHub profile](https://github.com/Alhamou): OpenBlock, RemoteDesk, pinFiy, closeAll, SafeShare, TopMovies, moveMouse, Haki.
+- [GitHub profile](https://github.com/Alhamou): Mousify, OpenBlock, RemoteDesk, pinFiy, closeAll, SafeShare, TopMovies, moveMouse, Haki.
 <!-- tools:start -->
+- [How Mousify opens files, clicks and types on your Mac by voice](https://hamou.de/articles/mousify/index.md): Mousify is an open-source Mac app that takes voice commands in English and Arabic. It reads the active window, clicks, types and shows answers in a small panel. Also in [Deutsch](https://hamou.de/de/articles/mousify/index.md) and [العربية](https://hamou.de/ar/articles/mousify/index.md).
 - [OpenBlock: an open-source ad blocker for Safari on Mac, with no tracking](https://hamou.de/articles/openblock/index.md): OpenBlock is an open-source ad blocker for Safari on macOS. It turns real filter lists into Safari's native content blockers and has no tracking. Also in [Deutsch](https://hamou.de/de/articles/openblock/index.md) and [العربية](https://hamou.de/ar/articles/openblock/index.md).
 - [RemoteDesk: an open-source Mac-to-Mac remote desktop for your local network](https://hamou.de/articles/remotedesk/index.md): RemoteDesk is an open-source Mac-to-Mac remote desktop for local networks. It streams the screen with hardware H.264 and forwards input. For trusted networks only. Also in [Deutsch](https://hamou.de/de/articles/remotedesk/index.md) and [العربية](https://hamou.de/ar/articles/remotedesk/index.md).
 - [pinFiy: colored sticky notes for the Mac, with a small pin in the menu bar](https://hamou.de/articles/pinfiy/index.md): pinFiy is an open-source macOS sticky notes app. Each note is its own window, Arabic runs right to left, and there is no account, cloud sync or network access. Also in [Deutsch](https://hamou.de/de/articles/pinfiy/index.md) and [العربية](https://hamou.de/ar/articles/pinfiy/index.md).
