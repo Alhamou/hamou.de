@@ -430,6 +430,10 @@ def parse_body(md, where):
     return main, faq
 
 
+def screenshot_url(path):
+    return abs_url(path) + '?v=' + ver(path.lstrip('/'))
+
+
 def render_blocks(blocks, used, toc):
     out = []
     for kind, payload in blocks:
@@ -449,7 +453,7 @@ def render_blocks(blocks, used, toc):
             if len(header) != 24 or not header.startswith(b'\x89PNG\r\n\x1a\n'):
                 raise SystemExit('Invalid PNG screenshot: ' + path)
             width, height = struct.unpack('>II', header[16:])
-            src = esc(abs_url(path))
+            src = esc(screenshot_url(path))
             out.append(f'<figure class="artScreenshot"><a href="{src}">'
                        f'<img src="{src}" alt="{esc(alt)}" width="{width}" height="{height}" '
                        f'loading="lazy" decoding="async"></a><figcaption>{esc(caption)}</figcaption></figure>')
@@ -523,6 +527,8 @@ def load_articles():
             # The visible caption contributes to reading time, the PNG URL does not.
             prose = SCREENSHOT.sub(lambda match: match.group(3), text)
             words = len(re.findall(r'\S+', plain(prose)))
+            text = SCREENSHOT.sub(
+                lambda m: f'![{m[1]}]({screenshot_url(m[2])} "{m[3]}")', text)
             langs[lang] = {
                 'fm': fm, 'md': text.strip() + '\n', 'body_html': body_html, 'faq': faq,
                 'faq_html': faq_html, 'toc': toc, 'words': words,
