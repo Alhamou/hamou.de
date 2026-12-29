@@ -16,11 +16,15 @@ Stell dir vor, du nimmst ein Tutorial zur Tonbearbeitung auf. Im Browser spielst
 
 VoiceRecords speichert den Ton des Mac und das Signal des Mikrofons auf zwei getrennten Spuren in einer M4A-Datei. Dreh bei der Wiedergabe den Systemton leiser, um deine Erklärung besser zu verstehen. Schaltest du die Mikrofonspur stumm, hörst du das Beispiel für sich allein.
 
+![VoiceRecords mit der Wellenform einer Podcast-Probe und zwei Lautstärkereglern](https://hamou.de/oss/voicerecords/library.png "In diesem Beispiel liegt der Systemton bei 62 % und das Mikrofon bei 90 %.")
+
 ## Wo soll der Schnitt beginnen?
 
 Öffne die Aufnahme und wähle **Edit** oder drücke `⌘E`. Ziehe über die Wellenform, um den wiederholten Satz zu markieren. Setze den Zeiger auf das erste Wort, das du entfernen möchtest. Zoome mit dem Mausrad oder mit zwei Fingern auf dem Trackpad hinein. Der Zeitpunkt unter dem Zeiger bleibt beim Zoomen an derselben Stelle. So kannst du den Rand der Markierung bis an den Wortanfang schieben.
 
 Mit **Zoom to Selection** siehst du beide Enden der Auswahl. In der vergrößerten Ansicht kannst du Anfang und Ende in Schritten von einer Hundertstelsekunde verschieben.
+
+![Vierfach vergrößerte Wellenform mit roter Markierung und einer Taste für die Schnittvorschau](https://hamou.de/oss/voicerecords/editor.png "Die Vorschau überspringt die rot markierten 6,48 Sekunden.")
 
 - **Play Selection** spielt den markierten Abschnitt ab. Hör nach, ob du davon noch etwas behalten möchtest.
 - **Preview After Cut** setzt bis zu drei Sekunden vor der Schnittstelle ein, überspringt die Auswahl und spielt dann weiter. Fehlt das Ende eines Wortes oder eine natürliche Pause, verschiebe den Rand der Auswahl und hör noch einmal hin.
@@ -30,6 +34,8 @@ Die Vorschau lässt die Datei unverändert. Sobald du **Remove** bestätigst, en
 ## Was passiert beim Schließen des Fensters?
 
 Die Aufnahme beginnt mit **Start Recording**. Das rote Symbol in der Menüleiste zeigt an, dass die Aufnahme auch bei geschlossenem Fenster weiterläuft. Während einer Pause ist es orange. Nach dem Stoppen und Speichern wird es wieder blau.
+
+![Aufnahmefenster mit Zeitangabe, Pause- und Stopptaste und beiden Pegelanzeigen](https://hamou.de/oss/voicerecords/recording.png "Der blaue Balken zeigt den Systemton, der orange den Mikrofonpegel.")
 
 Standardmäßig liegen die Aufnahmen lokal unter `~/Music/VoiceRecords`. In den Einstellungen kannst du Ordner, Aufbewahrungsdauer und Speicherlimit ändern. Mit einem Stern schützt du eine Aufnahme vor dem automatischen Löschen.
 

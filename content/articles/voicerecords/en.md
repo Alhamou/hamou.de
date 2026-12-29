@@ -16,11 +16,15 @@ Imagine recording a tutorial about sound editing. You play an example in your br
 
 VoiceRecords saves what the Mac plays and what the microphone picks up as two tracks in one M4A file. Lower the system audio in the player to hear your explanation more clearly. Mute the microphone and you can check how the example sounded on its own.
 
+![The VoiceRecords library with a sample podcast waveform and two volume sliders](https://hamou.de/oss/voicerecords/library.png "In this example, the system track is at 62% and the microphone at 90%.")
+
 ## Where should the cut start?
 
 Open the recording and choose **Edit** or press `⌘E`. Drag across the waveform to mark the repeated sentence. Place the pointer over the first word you want to remove and scroll with the mouse or pinch on a trackpad. The time under the pointer stays in place as you zoom, so you can move the handle to the edge of the word.
 
 **Zoom to Selection** brings both ends into view. While zoomed in, you can adjust the start and end in steps of one hundredth of a second.
+
+![A red selection on the waveform at 4× zoom, with Preview After Cut below it](https://hamou.de/oss/voicerecords/editor.png "Preview After Cut skips the 6.48 seconds marked in red.")
 
 - **Play Selection** plays the passage you marked. Listen for anything you want to keep.
 - **Preview After Cut** starts up to three seconds before the cut, skips the selection and continues playing. If you lose the end of a word or a natural pause, move the handle and listen again.
@@ -30,6 +34,8 @@ The preview leaves the file untouched. When you confirm **Remove**, VoiceRecords
 ## What happens when the window closes?
 
 Recording begins when you choose **Start Recording**. A red menu bar icon tells you the recorder is still running when the library window is closed. The icon turns amber when paused and blue after you stop and save.
+
+![VoiceRecords showing the timer, Pause and Stop buttons and two input meters](https://hamou.de/oss/voicerecords/recording.png "The blue meter shows system audio. The orange meter shows the microphone.")
 
 VoiceRecords stores recordings locally in `~/Music/VoiceRecords` by default. Settings let you change the folder, retention period and storage limit. Star a recording to protect it from automatic cleanup.
 

@@ -312,6 +312,30 @@
   border-bottom: 1px solid var(--ink);
 }
 
+.artScreenshot {
+  margin: 28px 0 32px;
+}
+
+.artScreenshot a {
+  display: block;
+  border: 0;
+  cursor: zoom-in;
+}
+
+.artScreenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 5px 10px rgb(18 19 15 / 10%));
+}
+
+.artScreenshot figcaption {
+  margin-top: 14px;
+  color: #55564f;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
 .artBody code {
   direction: ltr;
   unicode-bidi: isolate;

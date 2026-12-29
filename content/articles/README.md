@@ -79,6 +79,16 @@ To add a tool:
 | `video.by_lang` | Optional. A video recorded in another language, e.g. `"ar": {...}` with its own `youtube_id`, title, description, `upload_date`, `language` and poster texts. That language's page shows it, with its own poster in `/ar/articles/<slug>/poster.jpg`; languages without an entry show the main video. An entry can also reuse the same `youtube_id` and only translate `title`, `description` and the poster texts (TakeCar does this: one Arabic video, shown with English, German and Arabic text). The poster is always written in the page's language; `language` is the language spoken in the video. |
 | `draft` | Set to `true` to keep the article out of the build. |
 
+## Screenshots
+
+Store a PNG in `oss/<slug>/` and put the image on its own line. Use the full
+hamou.de URL so the Markdown copy and Atom feed also work outside the site.
+Translate the alt text and caption for each language. Use only demo data.
+
+```md
+![Two volume sliders](https://hamou.de/oss/voicerecords/library.png "Adjust each track independently.")
+```
+
 ## The Markdown files
 
 Each file starts with front matter:
