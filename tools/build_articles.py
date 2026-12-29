@@ -36,6 +36,7 @@ import json
 import math
 import os
 import re
+import struct
 import subprocess
 import sys
 import tempfile
@@ -301,6 +302,8 @@ def git_date(rel):
 
 BOLD = re.compile(r'\*\*(.+?)\*\*')
 LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
+SCREENSHOT = re.compile(r'!\[([^\]]+)\]\(' + re.escape(SITE) +
+                        r'(/oss/[a-z0-9-]+/[a-z0-9-]+\.png) "([^"]+)"\)')
 
 
 NOBREAK = re.compile(r'(?<![\w-])[A-Za-z]+-\d[\w.]*(?:-[A-Za-z0-9.]+)*(?![\w-])')
@@ -375,6 +378,13 @@ def parse_body(md, where):
 
     for raw in md.splitlines():
         line = raw.rstrip()
+        if line.startswith('!['):
+            flush()
+            match = SCREENSHOT.fullmatch(line)
+            if not match:
+                raise SystemExit('%s: expected a screenshot URL, alt text and caption' % where)
+            blocks.append(('screenshot', match.groups()))
+            continue
         if line.strip() == '<!-- faq -->':
             flush()
             blocks.append(('faq', None))
@@ -431,6 +441,18 @@ def render_blocks(blocks, used, toc):
             out.append('<h3>%s</h3>' % inline_html(payload))
         elif kind == 'p':
             out.append('<p>%s</p>' % inline_html(payload))
+        elif kind == 'screenshot':
+            alt, path, caption = payload
+            # Reserve the native aspect ratio before the image loads.
+            with open(os.path.join(ROOT, path.lstrip('/')), 'rb') as image:
+                header = image.read(24)
+            if len(header) != 24 or not header.startswith(b'\x89PNG\r\n\x1a\n'):
+                raise SystemExit('Invalid PNG screenshot: ' + path)
+            width, height = struct.unpack('>II', header[16:])
+            src = esc(abs_url(path))
+            out.append(f'<figure class="artScreenshot"><a href="{src}">'
+                       f'<img src="{src}" alt="{esc(alt)}" width="{width}" height="{height}" '
+                       f'loading="lazy" decoding="async"></a><figcaption>{esc(caption)}</figcaption></figure>')
         elif kind == 'ul':
             out.append('<ul>\n%s\n</ul>' % '\n'.join('<li>%s</li>' % inline_html(i) for i in payload))
     return '\n'.join(out)
@@ -498,7 +520,9 @@ def load_articles():
             body_html = render_blocks(main, used, toc)
             faq_html = render_faq(faq, used, toc) if faq else ''
             text = '\n'.join(l for l in body.splitlines() if l.strip() != '<!-- faq -->')
-            words = len(re.findall(r'\S+', plain(text)))
+            # The visible caption contributes to reading time, the PNG URL does not.
+            prose = SCREENSHOT.sub(lambda match: match.group(3), text)
+            words = len(re.findall(r'\S+', plain(prose)))
             langs[lang] = {
                 'fm': fm, 'md': text.strip() + '\n', 'body_html': body_html, 'faq': faq,
                 'faq_html': faq_html, 'toc': toc, 'words': words,

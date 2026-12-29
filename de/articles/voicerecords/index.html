@@ -54,7 +54,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=638e768c">
-  <link rel="stylesheet" href="/articles/article.css?v=b058ca98">
+  <link rel="stylesheet" href="/articles/article.css?v=1b585387">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -180,7 +180,7 @@
         "https://hamou.de/de/articles/voicerecords/og.jpg"
       ],
       "articleSection": "Open-Source-Tool",
-      "wordCount": 506,
+      "wordCount": 539,
       "isAccessibleForFree": true,
       "keywords": [
         "VoiceRecords",
@@ -299,9 +299,11 @@
 <h2 id="zwei-tonspuren-in-einer-datei">Zwei Tonspuren in einer Datei</h2>
 <p>Stell dir vor, du nimmst ein Tutorial zur Tonbearbeitung auf. Im Browser spielst du ein Hörbeispiel ab und erklärst gleichzeitig, worauf man achten soll. Beim Abhören merkst du, dass das Beispiel genau das Wort übertönt, das du betonen wolltest.</p>
 <p>VoiceRecords speichert den Ton des Mac und das Signal des Mikrofons auf zwei getrennten Spuren in einer M4A-Datei. Dreh bei der Wiedergabe den Systemton leiser, um deine Erklärung besser zu verstehen. Schaltest du die Mikrofonspur stumm, hörst du das Beispiel für sich allein.</p>
+<figure class="artScreenshot"><a href="https://hamou.de/oss/voicerecords/library.png"><img src="https://hamou.de/oss/voicerecords/library.png" alt="VoiceRecords mit der Wellenform einer Podcast-Probe und zwei Lautstärkereglern" width="1060" height="748" loading="lazy" decoding="async"></a><figcaption>In diesem Beispiel liegt der Systemton bei 62 % und das Mikrofon bei 90 %.</figcaption></figure>
 <h2 id="wo-soll-der-schnitt-beginnen">Wo soll der Schnitt beginnen?</h2>
 <p>Öffne die Aufnahme und wähle <strong>Edit</strong> oder drücke <code>⌘E</code>. Ziehe über die Wellenform, um den wiederholten Satz zu markieren. Setze den Zeiger auf das erste Wort, das du entfernen möchtest. Zoome mit dem Mausrad oder mit zwei Fingern auf dem Trackpad hinein. Der Zeitpunkt unter dem Zeiger bleibt beim Zoomen an derselben Stelle. So kannst du den Rand der Markierung bis an den Wortanfang schieben.</p>
 <p>Mit <strong>Zoom to Selection</strong> siehst du beide Enden der Auswahl. In der vergrößerten Ansicht kannst du Anfang und Ende in Schritten von einer Hundertstelsekunde verschieben.</p>
+<figure class="artScreenshot"><a href="https://hamou.de/oss/voicerecords/editor.png"><img src="https://hamou.de/oss/voicerecords/editor.png" alt="Vierfach vergrößerte Wellenform mit roter Markierung und einer Taste für die Schnittvorschau" width="1060" height="748" loading="lazy" decoding="async"></a><figcaption>Die Vorschau überspringt die rot markierten 6,48 Sekunden.</figcaption></figure>
 <ul>
 <li><strong>Play Selection</strong> spielt den markierten Abschnitt ab. Hör nach, ob du davon noch etwas behalten möchtest.</li>
 <li><strong>Preview After Cut</strong> setzt bis zu drei Sekunden vor der Schnittstelle ein, überspringt die Auswahl und spielt dann weiter. Fehlt das Ende eines Wortes oder eine natürliche Pause, verschiebe den Rand der Auswahl und hör noch einmal hin.</li>
@@ -309,6 +311,7 @@
 <p>Die Vorschau lässt die Datei unverändert. Sobald du <strong>Remove</strong> bestätigst, entfernt VoiceRecords denselben Zeitraum aus allen Spuren, auch aus stummgeschalteten. Die App prüft die neue Datei und legt anschließend die ursprüngliche Audiodatei in den Papierkorb.</p>
 <h2 id="was-passiert-beim-schliessen-des-fensters">Was passiert beim Schließen des Fensters?</h2>
 <p>Die Aufnahme beginnt mit <strong>Start Recording</strong>. Das rote Symbol in der Menüleiste zeigt an, dass die Aufnahme auch bei geschlossenem Fenster weiterläuft. Während einer Pause ist es orange. Nach dem Stoppen und Speichern wird es wieder blau.</p>
+<figure class="artScreenshot"><a href="https://hamou.de/oss/voicerecords/recording.png"><img src="https://hamou.de/oss/voicerecords/recording.png" alt="Aufnahmefenster mit Zeitangabe, Pause- und Stopptaste und beiden Pegelanzeigen" width="1060" height="748" loading="lazy" decoding="async"></a><figcaption>Der blaue Balken zeigt den Systemton, der orange den Mikrofonpegel.</figcaption></figure>
 <p>Standardmäßig liegen die Aufnahmen lokal unter <code>~/Music/VoiceRecords</code>. In den Einstellungen kannst du Ordner, Aufbewahrungsdauer und Speicherlimit ändern. Mit einem Stern schützt du eine Aufnahme vor dem automatischen Löschen.</p>
 <h2 id="voicerecords-herunterladen">VoiceRecords herunterladen</h2>
 <p>Lade die DMG-Datei von <a href="https://github.com/Alhamou/VoiceRecords/releases/latest">GitHub Releases</a> herunter, öffne sie und ziehe VoiceRecords in den Ordner Programme. Erlaube bei der Einrichtung den Hintergrunddienst und den Zugriff auf Mikrofon und Systemton. Frage alle Beteiligten, bevor du ein Gespräch aufnimmst.</p>
