@@ -5,9 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/de/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/"/>
   <id>https://hamou.de/de/articles/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>Mac-Ton und Mikrofon aufnehmen und den Schnitt vorab hören</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/voicerecords/"/>
+    <id>https://hamou.de/de/articles/voicerecords/</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Mitten im Tutorial suchst du eine Datei und setzt danach noch einmal zum selben Satz an. Mit VoiceRecords hörst du schon vor dem Löschen, wie der Übergang zwischen den beiden Sätzen klingt.</summary>
+    <content type="html">&lt;h2 id=&quot;zwei-tonspuren-in-einer-datei&quot;&gt;Zwei Tonspuren in einer Datei&lt;/h2&gt;
+&lt;p&gt;Stell dir vor, du nimmst ein Tutorial zur Tonbearbeitung auf. Im Browser spielst du ein Hörbeispiel ab und erklärst gleichzeitig, worauf man achten soll. Beim Abhören merkst du, dass das Beispiel genau das Wort übertönt, das du betonen wolltest.&lt;/p&gt;
+&lt;p&gt;VoiceRecords speichert den Ton des Mac und das Signal des Mikrofons auf zwei getrennten Spuren in einer M4A-Datei. Dreh bei der Wiedergabe den Systemton leiser, um deine Erklärung besser zu verstehen. Schaltest du die Mikrofonspur stumm, hörst du das Beispiel für sich allein.&lt;/p&gt;
+&lt;h2 id=&quot;wo-soll-der-schnitt-beginnen&quot;&gt;Wo soll der Schnitt beginnen?&lt;/h2&gt;
+&lt;p&gt;Öffne die Aufnahme und wähle &lt;strong&gt;Edit&lt;/strong&gt; oder drücke &lt;code&gt;⌘E&lt;/code&gt;. Ziehe über die Wellenform, um den wiederholten Satz zu markieren. Setze den Zeiger auf das erste Wort, das du entfernen möchtest. Zoome mit dem Mausrad oder mit zwei Fingern auf dem Trackpad hinein. Der Zeitpunkt unter dem Zeiger bleibt beim Zoomen an derselben Stelle. So kannst du den Rand der Markierung bis an den Wortanfang schieben.&lt;/p&gt;
+&lt;p&gt;Mit &lt;strong&gt;Zoom to Selection&lt;/strong&gt; siehst du beide Enden der Auswahl. In der vergrößerten Ansicht kannst du Anfang und Ende in Schritten von einer Hundertstelsekunde verschieben.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Play Selection&lt;/strong&gt; spielt den markierten Abschnitt ab. Hör nach, ob du davon noch etwas behalten möchtest.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preview After Cut&lt;/strong&gt; setzt bis zu drei Sekunden vor der Schnittstelle ein, überspringt die Auswahl und spielt dann weiter. Fehlt das Ende eines Wortes oder eine natürliche Pause, verschiebe den Rand der Auswahl und hör noch einmal hin.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die Vorschau lässt die Datei unverändert. Sobald du &lt;strong&gt;Remove&lt;/strong&gt; bestätigst, entfernt VoiceRecords denselben Zeitraum aus allen Spuren, auch aus stummgeschalteten. Die App prüft die neue Datei und legt anschließend die ursprüngliche Audiodatei in den Papierkorb.&lt;/p&gt;
+&lt;h2 id=&quot;was-passiert-beim-schliessen-des-fensters&quot;&gt;Was passiert beim Schließen des Fensters?&lt;/h2&gt;
+&lt;p&gt;Die Aufnahme beginnt mit &lt;strong&gt;Start Recording&lt;/strong&gt;. Das rote Symbol in der Menüleiste zeigt an, dass die Aufnahme auch bei geschlossenem Fenster weiterläuft. Während einer Pause ist es orange. Nach dem Stoppen und Speichern wird es wieder blau.&lt;/p&gt;
+&lt;p&gt;Standardmäßig liegen die Aufnahmen lokal unter &lt;code&gt;~/Music/VoiceRecords&lt;/code&gt;. In den Einstellungen kannst du Ordner, Aufbewahrungsdauer und Speicherlimit ändern. Mit einem Stern schützt du eine Aufnahme vor dem automatischen Löschen.&lt;/p&gt;
+&lt;h2 id=&quot;voicerecords-herunterladen&quot;&gt;VoiceRecords herunterladen&lt;/h2&gt;
+&lt;p&gt;Lade die DMG-Datei von &lt;a href=&quot;https://github.com/Alhamou/VoiceRecords/releases/latest&quot;&gt;GitHub Releases&lt;/a&gt; herunter, öffne sie und ziehe VoiceRecords in den Ordner Programme. Erlaube bei der Einrichtung den Hintergrunddienst und den Zugriff auf Mikrofon und Systemton. Frage alle Beteiligten, bevor du ein Gespräch aufnimmst.&lt;/p&gt;
+&lt;p&gt;Emad Alhamou hat VoiceRecords in Swift entwickelt und den &lt;a href=&quot;https://github.com/Alhamou/VoiceRecords&quot;&gt;Quellcode auf GitHub&lt;/a&gt; unter der MIT-Lizenz veröffentlicht.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;haeufige-fragen&quot;&gt;
+&lt;h2 id=&quot;haeufige-fragen&quot;&gt;Häufige Fragen&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Kann ich nur meine Stimme exportieren?&lt;/h3&gt;
+&lt;p&gt;Ja. Wähle im Exportmenü die Mikrofonspur, wenn du nur deinen Kommentar verschicken möchtest. Du kannst auch den Systemton einzeln exportieren oder beide Spuren in einer Datei mischen.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Lädt VoiceRecords meine Aufnahmen hoch?&lt;/h3&gt;
+&lt;p&gt;Aufnahme, Vorschau und Schnitt laufen lokal auf dem Mac. VoiceRecords benötigt dafür weder ein Cloud-Konto noch einen externen Dienst zur Tonbearbeitung.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Kann ich nur aus der Mikrofonspur einen Abschnitt entfernen?&lt;/h3&gt;
+&lt;p&gt;Damit die Spuren synchron bleiben, entfernt ein Schnitt denselben Zeitraum aus beiden Spuren. Für getrennte Schnitte kannst du die Spuren einzeln exportieren und in einem Mehrspur-Editor bearbeiten.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>Wie Mousify auf Zuruf Dateien öffnet, klickt und tippt</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/de/articles/mousify/"/>
