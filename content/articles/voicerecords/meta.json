@@ -1,0 +1,22 @@
+{
+  "slug": "voicerecords",
+  "group": "tool",
+  "order": 0,
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "theme": { "bg": "#2d1219", "accent": "#ff9c91", "fg": "#fff8f5" },
+  "mark": "VOICE",
+  "icon": "oss/voicerecords.png",
+  "product": {
+    "name": "VoiceRecords",
+    "category": "MultimediaApplication",
+    "publisher": "person",
+    "operating_system": "macOS 15 or later",
+    "requirements": "Apple silicon or Intel Mac, microphone and system audio permissions",
+    "since": "2026-12",
+    "url": { "en": "https://github.com/Alhamou/VoiceRecords" },
+    "repo": "https://github.com/Alhamou/VoiceRecords",
+    "license": { "name": "MIT", "url": "https://opensource.org/license/mit" },
+    "language": ["Swift"]
+  }
+}

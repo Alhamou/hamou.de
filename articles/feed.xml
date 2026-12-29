@@ -5,9 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/articles/"/>
   <id>https://hamou.de/articles/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>Record your Mac and microphone, then listen before you cut</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/articles/voicerecords/"/>
+    <id>https://hamou.de/articles/voicerecords/</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Halfway through a tutorial, you stop to find a file and repeat the last sentence. VoiceRecords lets you hear how the words on either side will sound together before you remove the false start.</summary>
+    <content type="html">&lt;h2 id=&quot;two-tracks-in-one-file&quot;&gt;Two tracks in one file&lt;/h2&gt;
+&lt;p&gt;Imagine recording a tutorial about sound editing. You play an example in your browser and talk over it to point out a detail. When you listen back, the example drowns out the word you wanted to emphasize.&lt;/p&gt;
+&lt;p&gt;VoiceRecords saves what the Mac plays and what the microphone picks up as two tracks in one M4A file. Lower the system audio in the player to hear your explanation more clearly. Mute the microphone and you can check how the example sounded on its own.&lt;/p&gt;
+&lt;h2 id=&quot;where-should-the-cut-start&quot;&gt;Where should the cut start?&lt;/h2&gt;
+&lt;p&gt;Open the recording and choose &lt;strong&gt;Edit&lt;/strong&gt; or press &lt;code&gt;⌘E&lt;/code&gt;. Drag across the waveform to mark the repeated sentence. Place the pointer over the first word you want to remove and scroll with the mouse or pinch on a trackpad. The time under the pointer stays in place as you zoom, so you can move the handle to the edge of the word.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Zoom to Selection&lt;/strong&gt; brings both ends into view. While zoomed in, you can adjust the start and end in steps of one hundredth of a second.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Play Selection&lt;/strong&gt; plays the passage you marked. Listen for anything you want to keep.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preview After Cut&lt;/strong&gt; starts up to three seconds before the cut, skips the selection and continues playing. If you lose the end of a word or a natural pause, move the handle and listen again.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The preview leaves the file untouched. When you confirm &lt;strong&gt;Remove&lt;/strong&gt;, VoiceRecords cuts the same interval from every track, including muted tracks. It checks the new file before moving the original audio file to the Trash.&lt;/p&gt;
+&lt;h2 id=&quot;what-happens-when-the-window-closes&quot;&gt;What happens when the window closes?&lt;/h2&gt;
+&lt;p&gt;Recording begins when you choose &lt;strong&gt;Start Recording&lt;/strong&gt;. A red menu bar icon tells you the recorder is still running when the library window is closed. The icon turns amber when paused and blue after you stop and save.&lt;/p&gt;
+&lt;p&gt;VoiceRecords stores recordings locally in &lt;code&gt;~/Music/VoiceRecords&lt;/code&gt; by default. Settings let you change the folder, retention period and storage limit. Star a recording to protect it from automatic cleanup.&lt;/p&gt;
+&lt;h2 id=&quot;download-voicerecords&quot;&gt;Download VoiceRecords&lt;/h2&gt;
+&lt;p&gt;Open the DMG from &lt;a href=&quot;https://github.com/Alhamou/VoiceRecords/releases/latest&quot;&gt;GitHub Releases&lt;/a&gt; and drag VoiceRecords into Applications. Follow the setup prompts to allow the background recorder, microphone and system audio capture. Ask everyone involved before recording a conversation.&lt;/p&gt;
+&lt;p&gt;Emad Alhamou wrote VoiceRecords in Swift and published the &lt;a href=&quot;https://github.com/Alhamou/VoiceRecords&quot;&gt;source code on GitHub&lt;/a&gt; under the MIT license.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;questions&quot;&gt;
+&lt;h2 id=&quot;questions&quot;&gt;Questions&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Can I export just my voice?&lt;/h3&gt;
+&lt;p&gt;Yes. Choose the microphone track from the export menu to send someone the narration alone. You can also export the system track or mix both tracks into one file.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Does VoiceRecords upload my audio?&lt;/h3&gt;
+&lt;p&gt;Recording, previewing and cutting all happen on the Mac. VoiceRecords requires no cloud account or external audio processing service.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;Can I cut the microphone while keeping the system audio in that interval?&lt;/h3&gt;
+&lt;p&gt;A cut removes the same interval from both tracks to keep them in sync. To edit one independently, export the tracks separately and open them in a multitrack audio editor.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>How Mousify opens files, clicks and types on your Mac by voice</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/articles/mousify/"/>

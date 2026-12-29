@@ -5,9 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://hamou.de/ar/articles/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/"/>
   <id>https://hamou.de/ar/articles/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Emad Alhamou</name><uri>https://hamou.de/</uri></author>
   <icon>https://hamou.de/favicon-32x32.png</icon>
+  <entry>
+    <title>كيف تسجّل صوت الماك والميكروفون وتسمع نتيجة القص قبل الحذف</title>
+    <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/voicerecords/"/>
+    <id>https://hamou.de/ar/articles/voicerecords/</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>أثناء تسجيل شرح على الماك، توقّفت لتبحث عن ملف ثم أعدت الجملة الأخيرة. في VoiceRecords يمكنك سماع نهاية الجملة الأولى تتصل ببداية التالية قبل أن تقرّر أين تقصّ.</summary>
+    <content type="html">&lt;h2 id=&quot;صوت-الشرح-وصوت-التطبيق-في-ملف-واحد&quot;&gt;صوت الشرح وصوت التطبيق في ملف واحد&lt;/h2&gt;
+&lt;p&gt;لنفترض أنك تشرح طريقة تعديل مقطع صوتي. تشغّل المثال من المتصفّح، ثم تتحدّث فوقه لتلفت الانتباه إلى تفصيل صغير. عند مراجعة التسجيل، تكتشف أن صوت المثال أعلى من صوتك ويغطّي الكلمة التي أردت إبرازها.&lt;/p&gt;
+&lt;p&gt;يحفظ VoiceRecords ما يشغّله الماك وما يلتقطه الميكروفون في مسارين منفصلين داخل ملف M4A واحد. في المشغّل، خفّض صوت النظام أو اكتمه لتسمع شرحك وحده. ويمكنك كتم الميكروفون لتراجع المثال كما خرج من الماك.&lt;/p&gt;
+&lt;h2 id=&quot;كيف-تختار-مكان-القص&quot;&gt;كيف تختار مكان القص؟&lt;/h2&gt;
+&lt;p&gt;افتح التسجيل واضغط &lt;strong&gt;Edit&lt;/strong&gt; أو استخدم &lt;code&gt;⌘E&lt;/code&gt;. اسحب فوق الموجة لتحديد الجملة المكرّرة. ضع المؤشّر عند أول كلمة تريد حذفها ومرّر عجلة الماوس، أو باعد بين إصبعين على لوحة اللمس. يبقى موضع الصوت تحت المؤشّر ثابتًا أثناء التكبير، فتستطيع تحريك طرف التحديد بدقّة.&lt;/p&gt;
+&lt;p&gt;يعرض &lt;strong&gt;Zoom to Selection&lt;/strong&gt; طرفي المقطع معًا. ويمكنك ضبط البداية والنهاية بخطوات من جزء من مئة من الثانية عند التكبير.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;يشغّل &lt;strong&gt;Play Selection&lt;/strong&gt; الجزء الذي حدّدته لتتأكّد مما ستحذفه.&lt;/li&gt;
+&lt;li&gt;يبدأ &lt;strong&gt;Preview After Cut&lt;/strong&gt; قبل موضع القص بما يصل إلى ثلاث ثوانٍ، ويتجاوز الجزء المحدّد ثم يتابع التشغيل. إذا انقطع آخر حرف من كلمة أو اختفت وقفة طبيعية، حرّك طرف التحديد وجرّب من جديد.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;لا تغيّر المعاينة الملف. عند تأكيد &lt;strong&gt;Remove&lt;/strong&gt; يحذف التطبيق الفترة نفسها من جميع المسارات، حتى المكتومة منها. يتحقّق من الملف الجديد ثم ينقل ملف الصوت الأصلي إلى سلة المهملات.&lt;/p&gt;
+&lt;h2 id=&quot;أين-ت-حفظ-التسجيلات&quot;&gt;أين تُحفظ التسجيلات؟&lt;/h2&gt;
+&lt;p&gt;يبدأ التسجيل عند الضغط على &lt;strong&gt;Start Recording&lt;/strong&gt;. يشير اللون الأحمر في شريط القوائم إلى أن التسجيل مستمر، حتى بعد إغلاق نافذة المكتبة. يتحوّل الرمز إلى البرتقالي عند الإيقاف المؤقّت، ويعود إلى الأزرق بعد الإيقاف والحفظ.&lt;/p&gt;
+&lt;p&gt;يحفظ التطبيق التسجيلات محليًا في &lt;code&gt;~/Music/VoiceRecords&lt;/code&gt; افتراضيًا. تتيح الإعدادات تغيير المجلد ومدة الاحتفاظ بالتسجيلات وحدّ مساحة التخزين. ضع نجمة على التسجيلات التي تريد حمايتها من التنظيف التلقائي.&lt;/p&gt;
+&lt;h2 id=&quot;تنزيل-voicerecords&quot;&gt;تنزيل VoiceRecords&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Alhamou/VoiceRecords/releases/latest&quot;&gt;نزّل التطبيق من GitHub&lt;/a&gt;، وافتح ملف DMG واسحب VoiceRecords إلى مجلد التطبيقات. اتبع خطوات الإعداد للسماح بتشغيل خدمة التسجيل في الخلفية والوصول إلى الميكروفون وصوت النظام. استأذن المشاركين قبل تسجيل أي محادثة.&lt;/p&gt;
+&lt;p&gt;طوّر عماد الحمو التطبيق بلغة Swift ونشر &lt;a href=&quot;https://github.com/Alhamou/VoiceRecords&quot;&gt;الكود المصدري&lt;/a&gt; برخصة MIT.&lt;/p&gt;
+&lt;section class=&quot;artFaq&quot; aria-labelledby=&quot;أسئلة-شائعة&quot;&gt;
+&lt;h2 id=&quot;أسئلة-شائعة&quot;&gt;أسئلة شائعة&lt;/h2&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل يمكنني تصدير صوت الميكروفون وحده؟&lt;/h3&gt;
+&lt;p&gt;نعم. اختر الميكروفون من قائمة التصدير إذا أردت إرسال التعليق الصوتي فقط. يمكنك أيضًا تصدير صوت النظام وحده أو دمج المسارين في ملف واحد.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل يُرسل التطبيق الصوت إلى خدمة خارجية؟&lt;/h3&gt;
+&lt;p&gt;تجري عمليات التسجيل والمعاينة والقص على الماك. لا يحتاج التطبيق إلى حساب سحابي أو خدمة خارجية لمعالجة الصوت.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;artQ&quot;&gt;
+&lt;h3&gt;هل يمكنني حذف جزء من صوت الميكروفون مع إبقاء صوت النظام؟&lt;/h3&gt;
+&lt;p&gt;يطبّق القص على المسارين معًا للمحافظة على التزامن. إذا كنت تحتاج إلى تعديل مسار واحد بشكل مستقل، يمكنك تصدير كل مسار على حدة وتحريره في محرّر صوت آخر.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/section&gt;</content>
+  </entry>
   <entry>
     <title>Mousify يفتح الملفات وينقر ويكتب على ماك بأوامر صوتية</title>
     <link rel="alternate" type="text/html" href="https://hamou.de/ar/articles/mousify/"/>

@@ -942,7 +942,8 @@ footer a:focus-visible,
 .ossCard header {
   align-items: baseline;
   justify-content: space-between;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 4px 16px;
   display: flex;
 }
 
